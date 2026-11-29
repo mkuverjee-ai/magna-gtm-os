@@ -113,6 +113,34 @@ booking links (below).
 - **Attachments** come from the SalesDRIVE knowledge base. Use cases for work not yet delivered are
   marked as capabilities and never described as case studies.
 
+## CRM
+
+**Salesforce write rule** (agreed with Minal 29 Nov 2026). The team works in Account, Contact and
+Opportunity; Salesforce Leads are not used.
+
+- **Triggers:** (1) the **Add to Salesforce** button on a lead in Pipeline › Leads, where a person
+  sees what will be created and confirms; (2) **a booked meeting** (Calendly) does the same
+  automatically. The automatic path starts in confirm mode: each write waits for a click until
+  Minal switches it to automatic.
+- **Read first, never overwrite:** match the account by company domain, then by name. Existing
+  Accounts, Contacts and Opportunities are never edited; the system only creates what is missing.
+- **Account** (only if none matches): Name = company, record type Customer, Type Prospect,
+  Account Status Prospect, Country, Company Domain, Website, Owner (Operator) and Originator = the
+  lead's owner.
+- **Contact** (only if no contact has that email): first and last name, email, title, LinkedIn URL,
+  Lead Source (Inbound Form for the website, Email Reply for a reply, Meeting Booked for a
+  booking), linked to the account, Owner = the lead's owner.
+- **Opportunity:** record type Magna AI Standard Opp, Stage Qualification, Type New Business, close
+  date = end of next quarter, Lead Source as above, Country, Product of Interest when known, Owner
+  and Originator = the lead's owner. Named in the team pattern
+  `<YY>Q<n>_<Account>_<Products>_<Country>_<Use case>` (quarter of the close date; products and use
+  case typed on the button, "TBC" and "Meeting booked" on the automatic path). **No new
+  opportunity** if the account already has an open one; the contact is added and linked instead.
+- **Owner:** the SalesDRIVE owner of the lead, matched to their Salesforce user by email. A lead with
+  no owner, or an owner with no Salesforce user, is not written; it says so instead.
+- **Write-back:** the Salesforce ids go back on the lead (account, contact, opportunity) so it is
+  never created twice.
+
 ## Offers
 
 **Offer by buyer (13 Nov), in follow-up 2:** CISO or CRO → security governance review (D) or MagnaSECURE in shadow mode · CIO or CTO → MagnaFABRIC catalogue pilot or AI system sizing (F) · minister or agency head → AI-factory site feasibility study (C) or MagnaGRID · Head of Data and AI or a functional buyer → governed agent pilot (E) · everyone else → discovery workshop (B) · SMB → MagnaFORGE Core evaluation unit. Offer A below only where no step fits.
