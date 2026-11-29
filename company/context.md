@@ -97,7 +97,21 @@ If a prospect asks who Magna has done this for, hand the thread to Minal; don't 
 
 **ALWAYS:** connect every message to a business hypothesis, prove the research with one specific, verifiable signal, use one CTA, and make the prospect the centre.
 
-**Approval:** nothing is sent without Minal's approval.
+**Approval:** nothing is sent without Minal's approval, with one standing exception for inbound
+booking links (below).
+
+**Inbound auto-send rule** (agreed 29 Nov 2026; applies once it is built into SalesDRIVE):
+- **Sends automatically** a fixed, pre-approved template with the owner's booking link when the
+  website form says "Request a demo", or when a lead replies with a clear yes to a meeting.
+- **Comes to Approve › Inbound instead** when they ask a question, for pricing or for a document;
+  the spam, vendor or test filter flags it; they are in a live outbound campaign; the account has
+  an open opportunity owned by someone else; the owner has no booking link; or the message is
+  unclear.
+- **Hold:** 10 minutes with a Stop button for the first two weeks, then reviewed.
+- **Mailbox:** replies send from the mailbox the lead came in through, with the owner CC'd in
+  Outlook.
+- **Attachments** come from the SalesDRIVE knowledge base. Use cases for work not yet delivered are
+  marked as capabilities and never described as case studies.
 
 ## Offers
 
