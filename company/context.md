@@ -76,7 +76,11 @@ Use only these, worded as written. Anything not listed needs a team member to co
 
 **Follow-ups:** never "just following up"; each touch adds a new reason to reply. The last follow-up uses the proven close (see What has worked).
 
-**Subject lines:** short, specific, natural, max 8 words, lowercase-leaning is fine (e.g. "AI governance at {Company}"). Never "free", "$", a price or any money amount, and never the offer.
+**Subject lines** (2 Dec 2026, from Vanessa Van Edwards' method, adapted for cold email; live in the machine as `subjects/rules`):
+- **Big idea (default for touch 1):** the one specific thing they get, or the topic, built from their trigger or outcome. E.g. "AI governance after the CBUAE note", "sizing your first AI system".
+- **Curiosity (follow-ups, warm and event leads; at most one per sequence):** an honest question the email answers at once. E.g. "what would your auditors ask first?". Never clickbait, fake urgency or a false "Re:".
+- **Never generic:** "follow up", "checking in", "quick question", "meeting", "overview", "intro", "touching base". Each follow-up names its own new reason.
+- Still: max 8 words (machine: 2-6), lowercase-leaning, never "free", "$", a price or the offer. Judge on reply rate, not opens.
 
 **CTA:** one per message. Default: a 20-minute conversation. Use phrasings like "Would you be open to a quick conversation?", "Would it be useful to compare notes?", "Would 20 minutes be worthwhile?" and vary them. Avoid "Book a demo", "Schedule a discovery call" and "Click here to book".
 

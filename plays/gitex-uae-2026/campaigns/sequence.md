@@ -3,6 +3,8 @@
 Three product tracks, four emails each. Every email follows Lisiane's structure:
 **Pain → Answer (one offering, one sentence) → Proof (one fact from the deck) → Ask (booking link).**
 
+Subject lines follow the big idea / curiosity rule (`company/context.md`, 2 Dec 2026): no generic "at GITEX this week" or "after GITEX".
+
 Variables: `{{firstName}}`, `{{companyName}}`, `{{stand}}` (hall and stand number), `{{booking_link}}`
 (the link of whoever hosts the track), `{{host}}` (Seb, Thomas or Tayyar), and for follow-up 1
 `{{industry_pain}}` and `{{industry_answer}}` from the industry table at the end.
@@ -28,7 +30,7 @@ We are showing it at GITEX next week ({{stand}}). Would 20 minutes with {{host}}
 
 ### A2 · Follow-up 1 · Mon 7 Dec
 
-**Subject:** at GITEX this week
+**Subject:** AI servers you own, at GITEX
 
 Hi {{firstName}},
 
@@ -56,7 +58,7 @@ We are at GITEX until Friday. Would it be worth starting the sizing with {{host}
 
 ### A4 · Follow-up 3 · Mon 14 Dec
 
-**Subject:** after GITEX
+**Subject:** one evaluation unit, not a full build
 
 Hi {{firstName}},
 
@@ -88,7 +90,7 @@ We are showing it at GITEX next week ({{stand}}). Would 20 minutes with {{host}}
 
 ### B2 · Follow-up 1 · Mon 7 Dec
 
-**Subject:** at GITEX this week
+**Subject:** what would your auditors ask first?
 
 Hi {{firstName}},
 
@@ -116,7 +118,7 @@ We are at GITEX until Friday. Would it be worth scoping the pilot with {{host}}?
 
 ### B4 · Follow-up 3 · Mon 14 Dec
 
-**Subject:** after GITEX
+**Subject:** one place to see every AI model
 
 Hi {{firstName}},
 
@@ -148,7 +150,7 @@ We are showing it at GITEX next week ({{stand}}). Would 20 minutes with {{host}}
 
 ### C2 · Follow-up 1 · Mon 7 Dec
 
-**Subject:** at GITEX this week
+**Subject:** AI inside the tools staff use
 
 Hi {{firstName}},
 
@@ -176,7 +178,7 @@ We are at GITEX until Friday. Would it be worth choosing the team with {{host}}?
 
 ### C4 · Follow-up 3 · Mon 14 Dec
 
-**Subject:** after GITEX
+**Subject:** the AI staff actually open
 
 Hi {{firstName}},
 
