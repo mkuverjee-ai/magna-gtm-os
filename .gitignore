@@ -67,3 +67,7 @@ node_modules/
 
 # import_files.py scan plans: absolute laptop paths, per person
 .import/
+
+# Prospect-level lists kept local (names and titles; not pushed)
+plays/gitex-uae-2026/leads/contacts/gitex-machine-leads.csv
+plays/gitex-uae-2026/leads/contacts/gitex-clay-pilot.csv
