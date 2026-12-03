@@ -6,6 +6,11 @@ Read this before writing any copy. Every play inherits it.
 > rulings, products, offers and message rules its agents use), updated 13 Nov 2026 with Minal's
 > rulings 1-10 of that day (use-case proof, knowledge base, website, SMB). Where this file and the machine disagree, the machine is the newer source: re-sync
 > rather than edit one side only. Newest ruling wins.
+>
+> **3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md.** Applied below: seven
+> product lines, taglines and domain, proof points, the "how we work with clients" line, offers,
+> greeting and sign-off, buyer language and one approved mechanism line per product. The product
+> Vocabulary Files in `company/vocabulary/` were approved the same day.
 
 ---
 
@@ -13,11 +18,13 @@ Read this before writing any copy. Every play inherits it.
 
 | | |
 |---|---|
-| **Company** | Magna AI, magnaai.com |
+| **Company** | Magna AI, magna.ai (www.magna.ai; 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md) |
 | **What we are** | A Sovereign Global AI Transformer (GAIT): a strategic joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA |
 | **HQ / team locations** | Riyadh (Global Operations HQ), Tokyo (Global Holding HQ), Taipei (Global R&D HQ). Expanding across the Gulf, Asia and beyond |
 | **Positioning** | One partner for the full AI value chain, from silicon to intelligence, with security and sovereignty built in from day one. Integrated, Sovereign, AI-Native |
-| **Taglines (verbatim)** | "Own Your Intelligence" · "Igniting the Full AI Value Chain" · "From infrastructure to intelligence, building the enterprise AI economy." · "Where every company becomes an AI company." |
+| **Tagline (primary)** | "Own Your Intelligence" (title case). For LinkedIn, decks and signatures; not in cold email bodies (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md) |
+| **Company line** | "From infrastructure to intelligence, building the sovereign AI ecosystem." Used mainly with government and national-infrastructure buyers. Replaces "...building the enterprise AI economy." (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md) |
+| **Other taglines (verbatim)** | "Igniting the Full AI Value Chain" · "Where every company becomes an AI company." |
 | **Sending** | Instantly (email, one campaign per region), Lemlist (email + LinkedIn) |
 | **Data** | Clay (main list building and research), AI Ark, LeadMagic, BounceBan for email checks |
 | **CRM** | Salesforce. Booked meetings and positive replies sync from the Outbound Machine |
@@ -29,23 +36,41 @@ Read this before writing any copy. Every play inherits it.
 - **Everywhere else:** same first sentence, then "...in strategic partnership with NVIDIA: a Japanese company with global presence, serving Asia, Europe, the Middle East and Africa."
 - Both continue: "Our solutions cover sovereign AI applications and platforms, integrated AI infrastructure, AI factories and data centers, AI security and GRC, and AI consulting, professional, and managed services."
 - For data-centre, AI-factory, hyperscaler or GPU prospects, use the matching geography version but drop "AI factories and data centers" from the list.
+- The joint-venture wording is kept, and its partnership line is the only NVIDIA mention in outreach; NVIDIA Inception is not used (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md).
 
 ## What we sell
 
-Six product lines, one sovereign stack (September 2026 names; older docs say MagnaFUSION, MagnaSCALE60 or "Enterprise AI OS", don't use those).
+Seven product lines, one sovereign stack (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md: MagnaGALAXY is the seventh). September 2026 names; older docs say MagnaFUSION, MagnaSCALE60 or "Enterprise AI OS", don't use those.
 
 | Product | What it is | Buyer | Entry point | Signal to look for |
 |---|---|---|---|---|
-| **MagnaSCALE** | AI services: advisory, AI data-centre services, managed security. The gateway for most deals | CxO or programme lead | Discovery workshop or feasibility study | Any AI strategy move |
+| **MagnaSCALE** | AI services: one team that plans, builds, runs and secures your AI (advisory, AI data-centre services, managed security). The gateway for most deals. Outcome wording only, no pillar or phase count; "certify data centres" may be said | CxO or programme lead | Free assessment (the default offer), discovery workshop or feasibility study | Any AI strategy move |
 | **MagnaFABRIC** | AI backend: one control plane and catalogue for models, data and policies | CTO, infrastructure lead | Catalogue pilot | Fragmented AI stack, integration need |
-| **MagnaVERSE** | Agentic enterprise OS: 27 apps, 9 industry packs, 80+ pre-built agents | CIO | Governed agent pilot in one department | AI adoption or governance mandate |
-| **MagnaSECURE** | AI security fabric orchestrating multi-vendor tools across IT, OT and edge | CISO, security ops, risk | Security governance review or shadow SOC | SOC modernisation, audit pressure, vendor consolidation |
-| **MagnaFORGE** | AI hardware in four tiers, office to national AI factory, pre-integrated | CTO, data-centre ops | Evaluation unit, sizing study, POD reservation | DC expansion, GPU procurement, sovereignty mandate |
+| **MagnaVERSE** | The AI command centre: 9 industry packs, 80+ pre-built agents. Controls are "mapped to [named rules]", never "certified" | CIO | Governed agent pilot in one department (offer E); hands-on MagnaVERSE trial for product-aware and most-aware buyers | AI adoption or governance mandate |
+| **MagnaSECURE** | AI app and agent security, as sold today: model and skill scanners, a runtime guard and an automated red-team gate before release. The multi-vendor security fabric and the shadow SOC stay out of outreach | CISO, security ops, risk | Security governance review (offer D) | SOC modernisation, audit pressure, vendor consolidation |
+| **MagnaFORGE** | "AI infrastructure from a single office server to a full AI factory, delivered with the software and security already on it." Written just "MagnaFORGE": no tier names (Core, Prime, Sentinel, Reactor), specs, figures or bundling claims until a product owner confirms | CTO, data-centre ops | Free sizing of the first AI system (offer F). No evaluation unit | DC expansion, GPU procurement, sovereignty mandate |
 | **MagnaGRID** | Compute network and exchange: monetise or source GPU capacity, data stays in country | DC operator, GPU supplier | Capacity listing or demand posting | Compute monetisation, spare capacity |
+| **MagnaGALAXY** | Agentic workspace for every worker: 50+ apps in six suites, with an AI that uses only what the organisation grants. Pitched now, on its own tracks, from its Vocabulary File | Not yet set: ask Minal | An AI workspace pilot for one team, or the hands-on trial where it applies | Not yet set: ask Minal |
 
-- **Typical journey:** services → software pilot → hardware evaluation → scale to factory or data centre → security overlay → compute exchange.
+Product rows changed 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md (rulings 1, 2 and 18 to 24). "27 apps" is dropped from MagnaVERSE.
+
+### Mechanism lines (approved by Minal, 3 Dec 2026)
+
+One per product. Use it as written; it may be reworded into the buyer's own words (see Buyer language).
+
+| Product | Mechanism line |
+|---|---|
+| MagnaVERSE | One command centre that decides what your AI may know, where each request runs and what your agents may do, with every request on record. |
+| MagnaFORGE | One architecture from an office server to an AI factory, air-gap capable at every tier. |
+| MagnaGRID | Only the deal crosses the exchange: the work, the models and the data stay on your machines, in your country. |
+| MagnaFABRIC | One governed catalogue that every application uses for models, data and tools, with every request metered, so you know what each answer costs. |
+| MagnaSECURE | One company policy that follows each AI app from the first prompt to production, with evidence for every decision. |
+| MagnaSCALE | A maturity scan that leaves you a scorecard and a prioritised plan to move your AI from pilots to production. |
+| MagnaGALAXY | Every worker gets an agentic workspace; the AI in it uses only what your organisation grants. |
+
+- **Typical journey:** services → software pilot → hardware sizing → scale to factory or data centre → security overlay → compute exchange.
 - **Nine industry packs (MagnaVERSE):** government, defence, energy, banking, insurance, healthcare, telecom, manufacturing, education.
-- **Deal size:** $100K to $50M+, entered through low-friction first steps (workshop, pilot, evaluation).
+- **Deal size:** $100K to $50M+, entered through low-friction first steps (assessment, workshop, pilot, trial, sizing).
 - **Product-fit gate:** a lead qualifies when at least one product plausibly matches the account and the title matches that product's buyer. Same ICP for every product; only buyer, entry point and motion change. Name at most one product per email.
 
 **Buying process:** the first ask is a 20-minute conversation, then a no-cost first step (see Offers). Tier 1 accounts are routed to a senior Magna executive. Product motions have named delivery leads (see the machine's `routing/product_motions` row).
@@ -55,12 +80,25 @@ Six product lines, one sovereign stack (September 2026 names; older docs say Mag
 Use only these, worded as written. Anything not listed needs a team member to confirm it first.
 
 - 34 industry and functional verticals.
-- 995+ AI use cases.
-- 80+ pre-built agents.
+- 995+ AI use cases (confirmed by Minal, 3 Dec 2026).
+- 80+ pre-built agents (MagnaVERSE).
 - Joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA (exact wording above).
+- Title sponsor of the Global AI Show, Riyadh, June 2026 (MagnaVERSE was introduced there).
+- LEAP 2026 exhibitor.
+- Launched October 2025.
+- 50+ apps in six suites (MagnaGALAXY only).
+- "Secured by Trend Micro" may be used. TrendAI and Trend Vision One stay out of outreach.
+- Regulation: controls are "mapped to [named rules]", never "certified".
 - Capability sentences are fine ("Magna builds and operates sovereign AI factories"); customer names and customer results are not.
 
-**Internal only, never in outreach:** any figure or name from the machine's `kb/proof_internal` row, deal values, partner names, and the 1,700-case internal use-case library count.
+Proof list changed 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md (rulings 6 to 8, 11, 18 to 20). NVIDIA Inception is not used in outreach: the joint-venture partnership line is the only NVIDIA mention.
+
+**Internal only, never in outreach:** any figure or name from the machine's `kb/proof_internal` row, deal values, partner names, the 1,700-case internal use-case library count, NVIDIA Inception, and MagnaFORGE tier names, specs and figures.
+
+### How we work with clients
+
+Approved (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md, ruling 12), for the warm line:
+"Our engineers work inside your team, on site or remotely, connecting your data and systems and tuning the models to your requirements."
 
 ## Message rules
 
@@ -71,6 +109,8 @@ Use only these, worded as written. Anything not listed needs a team member to co
 - C-level and VPs below CEO: conversational, first name, peer to peer.
 - Middle East: respectful, concise, relationship-oriented, never patronising.
 - Africa: relationship first, credibility before casualness, no slang.
+
+**Greeting and sign-off** (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md, ruling 9): follow the brand guide, "Hi, <name>." and "Fearlessly,". Pending a Coach test before it replaces "Hi <name>," / "Thanks," in the live writer; until the test is done the live writer keeps its current greeting and sign-off.
 
 **Structure (touch 1):** a research hook (one dated, verifiable signal from the company) → the business problem it implies → how Magna helps (one product at most) → one low-friction ask. 80-150 words (up to about 250 for a full four-layer email). Follow-ups and LinkedIn: insight-led, observation → implication → question. Short paragraphs, a blank line between each. Emails go out as HTML with Minal's signature added automatically.
 
@@ -86,11 +126,13 @@ Use only these, worded as written. Anything not listed needs a team member to co
 
 **Prefer:** sovereignty, data residency, production-ready, governance, explainability, automation, operational efficiency, resilience, continuity, compliance. Cybersecurity is a business and operational issue, never fear-based.
 
+**Buyer language** (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md; from `company/vocabulary/buyer-language.md`): prefer the buyers' own words: "on your premises", "under your control", "you own it", "no lock-in", "Arabic". Use "sovereign" only with government and national-infrastructure buyers, and spell out what it means (for example, where the data and models run and who controls them). Buyers do not say "control plane". Mechanism lines may be reworded into these words.
+
 **Avoid:** synergies, unlock unprecedented value, best-in-class, cutting-edge, game-changing, revolutionise, "I hope this message finds you well", "I am reaching out to introduce myself", generic "AI is transforming everything".
 
 **NEVER:**
-1. Name another company as a peer or comparison. The only company names allowed in outbound text are the recipient's and Trend Micro, Wistron and NVIDIA (as parents and partner).
-2. Name any client, partner, target, investor, reference or security vendor, including everything on the deck's ecosystem slide. Never mention Westcon, CleanStart, Veptr, TxOne, VicOne, TrendAI or TrendLife.
+1. Name another company as a peer or comparison. The only company names allowed in outbound text are the recipient's and Trend Micro, Wistron and NVIDIA (as parents and partner, and "secured by Trend Micro"). The two approved events, the Global AI Show (Riyadh) and LEAP 2026, may be named as in the proof list (3 Dec 2026).
+2. Name any client, partner, target, investor, reference or security vendor, including everything on the deck's ecosystem slide. Never mention Westcon, CleanStart, Veptr, TxOne, VicOne, TrendAI, Trend Vision One or TrendLife.
 3. Quote customer results or testimonials (none are approved).
 4. Fake urgency or sound desperate.
 5. Over-explain the product, list features or write long company descriptions.
@@ -147,20 +189,26 @@ Opportunity; Salesforce Leads are not used.
 
 ## Offers
 
-**Offer by buyer (13 Nov), in follow-up 2:** CISO or CRO → security governance review (D) or MagnaSECURE in shadow mode · CIO or CTO → MagnaFABRIC catalogue pilot or AI system sizing (F) · minister or agency head → AI-factory site feasibility study (C) or MagnaGRID · Head of Data and AI or a functional buyer → governed agent pilot (E) · everyone else → discovery workshop (B) · SMB → MagnaFORGE Core evaluation unit. Offer A below only where no step fits.
+**Offer by buyer (13 Nov; updated 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md), in follow-up 2:** CISO or CRO → security governance review (D) · CIO or CTO → MagnaFABRIC catalogue pilot or AI system sizing (F) · minister or agency head → AI-factory site feasibility study (C) or MagnaGRID · Head of Data and AI or a functional buyer → governed agent pilot (E) · MagnaFORGE leads → the free sizing of their first AI system (F) · MagnaGALAXY leads → an AI workspace pilot for one team, or the hands-on trial where it applies · product-aware and most-aware buyers → the hands-on MagnaVERSE trial · everyone else → the free assessment (default) · smaller companies (SMB) → the half-day discovery workshop (B), the lighter option. The default below only where no step fits. "MagnaSECURE in shadow mode" and the MagnaFORGE Core evaluation unit are no longer offered.
 
-**Default (control):** "a free AI assessment worth $50K, identifying where AI can create the most value." It's the only price ever named. See Open questions: the real paid entry point is $10-15K.
+**Default (control), 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md (ruling 14):** "a free assessment: a workshop, a review of the AI systems you run today, and a costed plan". It replaces "a free AI assessment worth $50K" everywhere; no price is named in any offer.
 
 **Trial offers** (one per email, used only for leads tagged with that trial; exact wording):
-- **B:** "a free half-day AI discovery workshop with your team: a maturity scan and a prioritised use-case portfolio"
+- **B:** "a free half-day AI discovery workshop with your team: a maturity scan and a prioritised use-case portfolio" (the lighter option for smaller companies, ruling 14)
 - **C:** "a free AI-factory site feasibility study covering power, connectivity and the business case" (data-centre, telco, energy and sovereign-compute signals only)
 - **D:** "a free AI security governance review: a gap assessment against your regulator's AI and data rules" (CISO, CRO, compliance and regulation-driven signals only)
 - **E:** "a free two-week governed-agent pilot in one department, every action logged" (agentic AI signals only)
-- **F:** "a free sizing of the AI system your first production use case needs, on-premises and in-country" (infrastructure and CTO/CIO signals only)
+- **F:** "a free sizing of the AI system your first production use case needs, on-premises and in-country" (infrastructure and CTO/CIO signals only; the first step for every MagnaFORGE lead, ruling 15)
 
-An offer that wins (30+ sends per arm, clearly better reply or meeting rate) becomes the default for that segment once Minal adopts it. Never promise delivery dates.
+**Pilot (ruling 13):** offer E, the free two-week governed-agent pilot in one department, every action logged, is the pilot in outreach. The 90-day pilot with paid setup is for later sales stages only.
 
-**Other real first steps** (for replies and follow-ups): sovereign catalogue pilot on MagnaFABRIC; MagnaSECURE in shadow mode alongside the current SOC; office AI server evaluation unit (MagnaFORGE Core); enterprise AI system sizing (MagnaFORGE Prime/Sentinel); AI DC POD slot reservation (MagnaFORGE Reactor); MagnaGRID supply or demand listing.
+**Hands-on MagnaVERSE trial (rulings 16, 16a; trials available now):** offered to product-aware and most-aware buyers only, worded from the MagnaVERSE trial FAQ (Jul 2026). No trial length is stated; don't give one.
+
+**Not offered:** the MagnaFORGE evaluation unit, until its terms are confirmed (ruling 15).
+
+An offer that wins (30+ sends per arm, clearly better reply or meeting rate) becomes the default for that segment once Minal adopts it. Never promise delivery dates: "we start this week" is never used (ruling 17).
+
+**Other real first steps** (for replies and follow-ups; updated 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md): sovereign catalogue pilot on MagnaFABRIC; AI system sizing (MagnaFORGE); hands-on MagnaVERSE trial (product-aware and most-aware buyers); MagnaGRID supply or demand listing. Removed: MagnaSECURE in shadow mode (ruling 22) and the MagnaFORGE tier steps (evaluation unit, tier sizing, POD reservation; rulings 2, 15, 21).
 
 ## ICP
 
@@ -195,7 +243,7 @@ The sections below still apply where version 2 does not override them.
 2. **Innovative private companies** open to AI transformation, especially regulated ones (banks, insurers, hospitals).
 3. **Data-centre and AI-factory projects**, anywhere.
 4. **Funds:** sovereign wealth funds, PE and VCs buying AI for their portfolio.
-5. **Infrastructure providers and cloud operators** (13 Nov): data-centre operators, regional and neo-cloud providers, telcos selling cloud, GPU owners, for MagnaGRID, MagnaFORGE Reactor and white-label MagnaVERSE. Hyperscalers stay disqualified.
+5. **Infrastructure providers and cloud operators** (13 Nov): data-centre operators, regional and neo-cloud providers, telcos selling cloud, GPU owners, for MagnaGRID, MagnaFORGE (AI-factory scale; no tier names in outreach, 3 Dec) and white-label MagnaVERSE. Hyperscalers stay disqualified.
 
 **AI startups are not sales leads** (13 Nov): route them to the Magna Startup Ecosystem programme (compute credits, mentorship, co-selling, investor introductions; magnaai.com/partners) as partners.
 
@@ -204,7 +252,7 @@ The sections below still apply where version 2 does not override them.
 | | |
 |---|---|
 | **Geography** | P1 GCC (Saudi Arabia, UAE, Qatar, Bahrain, Oman, Kuwait) · P2 Malaysia, Taiwan, Pakistan, India, wider South-East Asia · P3 Egypt, Morocco · P4 South Africa, Kenya, Nigeria (other African markets for data-centre projects only, e.g. Algeria, Tunisia) · P5 Germany, UK, France, Australia, Singapore, Philippines, Vietnam, South Korea, Japan, Indonesia. **Hard excluded:** US, China, Israel, Lebanon. Taiwan is allowed for every list (26 Oct) |
-| **Size** | 50 to 25,000 employees (27 Oct). P1 100-1,000 · P2 1,000-25,000 · P3 50-100 only with a real AI or sovereignty signal. **SMB 50-250 (13 Nov): only with a regulatory or sovereignty reason** (regulated fintechs and payments, insurtechs, private hospitals, private universities, fund portfolio companies, government suppliers); others are Tier 3. SMB first step: a MagnaFORGE Core evaluation unit or the discovery workshop. Under 50 only if strategic (government entity, fund, data-centre developer). Over 25,000 = account-level only, no sequence (Aramco and HUMAIN pending Moataz). Each campaign picks its own bands: SMB 50-250, Mid-sized 250-1,000, Enterprise 1,000-25,000 |
+| **Size** | 50 to 25,000 employees (27 Oct). P1 100-1,000 · P2 1,000-25,000 · P3 50-100 only with a real AI or sovereignty signal. **SMB 50-250 (13 Nov): only with a regulatory or sovereignty reason** (regulated fintechs and payments, insurtechs, private hospitals, private universities, fund portfolio companies, government suppliers); others are Tier 3. SMB first step: the half-day discovery workshop, or the free sizing for MagnaFORGE leads (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md: no evaluation unit). Under 50 only if strategic (government entity, fund, data-centre developer). Over 25,000 = account-level only, no sequence (Aramco and HUMAIN pending Moataz). Each campaign picks its own bands: SMB 50-250, Mid-sized 250-1,000, Enterprise 1,000-25,000 |
 | **Revenue** | The real filter is investment capacity. Priority $100M-$1B+, then $10M-$100M, then under $10M if strategic |
 | **Industry** | Any industry with a credible AI use case in the library (28 Oct); never score a lead down for its industry alone. Named as on magnaai.com (13 Nov): Public Sector & Government (incl. defence) · Banking & Financial Services (incl. insurance) · Healthcare & Life Sciences · Education & Skills · Transportation & Logistics · Manufacturing & Industrial · Energy & Utilities · Technology, Media & Telecom · Professional & Business Services. Priority: 1 public sector and defence · 2 healthcare, financial services · 3 energy, telecom, **transportation and logistics (ports first)** · 4 education, manufacturing, **professional and business services (firms, not individual consultants)** · 5 any other library vertical. Strongest fit: the nine MagnaVERSE pack industries |
 | **Tech stack** | Best: fragmented point-solution AI stack needing integration. Then: hyperscaler-reliant for non-sovereign workloads. Then: basic AI seeking a platform |
@@ -276,10 +324,10 @@ Secondary: Head of AI/Data Science, Head of Innovation, Head of Cybersecurity, H
 ## Open questions
 
 - [ ] **Global reach:** should geography become a scoring weight instead of a gate (any country outside the four exclusions qualifies)? (Infrastructure operators and neo-clouds were added as business model 5 on 13 Nov.)
-- [ ] **Website naming:** magnaai.com still lists MagnaFUSION and MagnaREACTOR; outreach uses MagnaFABRIC and MagnaFORGE Reactor and doesn't link to those two pages until marketing updates them.
+- [ ] **Website naming:** magnaai.com still lists MagnaFUSION and MagnaREACTOR; outreach uses MagnaFABRIC and MagnaFORGE (no tier names) and doesn't link to those two pages until marketing updates them. The domain in copy is magna.ai (3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md); check that a page exists on magna.ai before linking to it (e.g. the partners page, cited above as magnaai.com/partners).
 - [ ] **SMB page:** the website has no SMB or mid-market page; asked of marketing 13 Nov.
 - [ ] **CRM data (ICP v2):** 41 of 47 lost deals have no loss reason; ICP tier mixes 'Tier' and 'P' scales; Amount gross vs net unconfirmed; company size mostly empty. Fixing these lets the ICP learn from wins and losses.
 - [ ] Kenya and India are in the profile and scoring but not in the matrix geography; Jordan and Afghanistan are unconfirmed.
 - [ ] Megacorps over 25,000 (Aramco, HUMAIN): employee-cap ruling pending with Moataz. Until then account-level, no sequence.
-- [ ] **Offer price:** emails offer "a free AI assessment worth $50K"; the positioning doc and gap analysis put the real entry point at a paid $10-15K assessment. Minal chose to leave it for now (28 Oct).
+- [x] **Offer price:** resolved 3 Dec 2026 (Minal's rulings, see company/vocabulary/DECISIONS.md, ruling 14). The default offer is now "a free assessment: a workshop, a review of the AI systems you run today, and a costed plan"; no price is named. (Was "a free AI assessment worth $50K"; the positioning doc and gap analysis put the paid entry point at $10-15K.)
 - [ ] Priority-5 markets (Germany, UK, France, Australia, Japan, South Korea) qualify but have no campaign; their leads currently fall into the Gulf campaign with Sun-Thu Riyadh timing.

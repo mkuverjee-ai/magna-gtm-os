@@ -18,7 +18,7 @@ and Responsible Adoption and Use of Artificial Intelligence and Machine Learning
 Financial Institutions. It applies to all LFIs the CBUAE supervises and reaches into governance,
 model risk management, outsourcing and operational resilience. It is not legally binding, but
 "institutions should expect the Guidance Note to form part of supervisory dialogue and regulatory
-assessments going forward", and "regulatory responsibility cannot be outsourced".
+assessments going forward", and, in one law firm's reading (not the note's own words), "regulatory responsibility cannot be outsourced".
 Sources: Hadef & Partners briefing (read 12 Nov 2026), GoTrust article of 23 Apr 2026. See
 `research/pqs/segment.md`.
 

@@ -52,6 +52,7 @@ Claude loads these on demand. Company positioning and proof live in `company/con
 | `pvp-builder` | Go wide on offers (gifts, mockups, risk reversal, done-for-you), then gate them down to ones you can deliver. |
 | `crawford-method` | Jordan Crawford's PQS/PVP framework, the Tension Triangle and the 7-part email. |
 | `schwartz-copywriter` | Eugene Schwartz adapted for B2B: Vocabulary File of verified claims, five awareness stages per buyer, market sophistication and the mechanism, assembled copy with an audit. |
+| `market-awareness-copywriter` | Breakthrough Advertising 9-dimension audit (third-party): grades one piece of copy A to F with three rewrites. A second opinion after the schwartz-copywriter audit; Magna rules override it. |
 | `atl-btl-messaging` | Message executives (ATL) differently from end-users (BTL). |
 | `personalization-6-buckets` | Six buckets of prospect research to personalise from. |
 | `personalization-hooks` | Strong vs lite hooks and how to tie research to relevance. |

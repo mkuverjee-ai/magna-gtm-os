@@ -1,0 +1,57 @@
+company,country,sector,why_likely_attending,source_url,already_in_salesdrive,in_pipeline
+e& (Etisalat),UAE,Telecom,"exhibitor (data centre, cloud and connectivity) and speaker (Group CEO)",https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://www.gitex.com/speakers-2026,"n (only e& Egypt, a separate entity, ids 432-433)",n
+du (Emirates Integrated Telecommunications),UAE,Telecom,exhibitor and speaker (Chief ICT Officer),https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://www.gitex.com/speakers-2026,y (id 1007),n
+Khazna Data Centers,UAE,Data-centre operator (G42 company),exhibitor (data centre showcase) and speaker (CEO; CTO),https://tradearabia.com/News/490618/GITEX-GLOBAL-2026-converges-6-000-exhibitors-in-Dubai ; https://www.gitex.com/speakers-2026,"n (SalesDRIVE ""Khazna"" id 312 is khazna.app, Saudi, a different company)",n
+Mashreq Bank,UAE,Banking,"speaker (Group Head of Technology, Transformation and Information; EVP Global Head of Information Security)",https://www.gitex.com/speakers-2026,"y (ids 176, 709)",n
+Zand,UAE,Banking (digital bank),"speaker (Head of Innovation, AI and Data)",https://www.gitex.com/speakers-2026,y (id 747),n
+Standard Chartered (UAE),UAE,Banking,"speaker (Head of Credit Portfolio Analytics, Middle East and Pakistan)",https://www.gitex.com/speakers-2026,n,n
+Al Etihad Payments,UAE,Payments infrastructure,speaker (Head of Information Security),https://www.gitex.com/speakers-2026,n,n
+Mubadala Investment Company,UAE,Sovereign investment fund,speaker (VP Cyber Security),https://www.gitex.com/speakers-2026,y (Mubadala id 1295; Mubadala Energy ids 378-379),n
+ADNOC,UAE,"Energy, oil and gas","speaker (Senior Adviser, Technology and Innovation)",https://www.gitex.com/speakers-2026,n,n
+ENOC,UAE,"Energy, oil and gas",speaker (Cyber Security Head),https://www.gitex.com/speakers-2026,"y (ids 699, 728)",n
+NMDC Group,UAE,Marine construction and energy services,speaker (Head of Information Security),https://www.gitex.com/speakers-2026,n,n
+Emaar Properties,UAE,Real estate,speaker (Founder and Managing Director),https://www.gitex.com/speakers-2026,n,n
+Bukhatir Investments,UAE,Conglomerate,speaker (Group CIO),https://www.gitex.com/speakers-2026,n,n
+Alshaya Group,Kuwait (speakers UAE-based),Retail,speaker (CTO; VP Marketing and eCommerce),https://www.gitex.com/speakers-2026,n,n
+Emirates Group,UAE,Aviation,speaker (Agile Delivery Manager),https://www.gitex.com/speakers-2026,n,n
+Dubai Airports,UAE,Transport and logistics,speaker (Head of Data and AI),https://www.gitex.com/speakers-2026,n,n
+Careem,UAE,"Consumer platform, mobility",speaker (VP Data and AI and Product),https://www.gitex.com/speakers-2026,n,n
+M42,UAE,Healthcare,speaker (CEO),https://www.gitex.com/speakers-2026,y (M42 Health id 768),n
+American Hospital Dubai,UAE,Healthcare,speaker (Group CEO; Group CIO),https://www.gitex.com/speakers-2026,"y (ids 382, 383)",n
+Institute for Healthier Living Abu Dhabi,UAE,Healthcare research,speaker (CEO) and LIVX participant,https://www.gitex.com/speakers-2026 ; https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/,n,n
+Khalifa University,UAE,Education and research,"speaker (Professor and Director, Center for Cyber Physical Systems)",https://www.gitex.com/speakers-2026,n,n
+Ministry of Education (UAE),UAE,Government,speaker (Minister),https://www.gitex.com/speakers-2026,"y (id 1290, no email)",n
+Ministry of Climate Change and Environment,UAE,Government,speaker (Assistant Undersecretary; Chief AI Officer),https://www.gitex.com/speakers-2026,n,n
+Ministry of Energy and Infrastructure,UAE,Government,speaker (Principal Information Security Officer),https://www.gitex.com/speakers-2026,n,n
+UAE Government AI Office (Minister of State for AI),UAE,Government,speaker (Minister of State for AI),https://www.gitex.com/speakers-2026,n,n
+UAE Cybersecurity Council,UAE,Government,exhibitor (GITEX Cyber Valley) and speaker (Head of Cyber Security for the UAE Government),https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://www.gitex.com/speakers-2026,n,n
+Ministry of Economy (UAE),UAE,Government,exhibitor,https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://astanatimes.com/2026/11/gitex-global-2026-to-bring-together-6000-tech-companies-startups-and-government-entities-in-dubai/,n,n
+Telecommunications and Digital Government Regulatory Authority (TDRA),UAE,Government regulator,exhibitor (runs the Federal Digital Government Platform),https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://astanatimes.com/2026/11/gitex-global-2026-to-bring-together-6000-tech-companies-startups-and-government-entities-in-dubai/,y (id 1304),n
+Digital Dubai Government Establishment / Dubai Digital Authority,UAE,Government,exhibitor (organises the Government of Dubai Pavilion) and speaker (CEO),https://astanatimes.com/2026/11/gitex-global-2026-to-bring-together-6000-tech-companies-startups-and-government-entities-in-dubai/ ; https://www.wam.ae/en/article/17jz8e2-government-dubai-pavilion-brings-together-over ; https://www.gitex.com/speakers-2026,y (Digital Dubai id 772),n
+Dubai Future Foundation,UAE,Government,"speaker (Director, Dubai Centre for AI)",https://www.gitex.com/speakers-2026,n,n
+Dubai Police,UAE,Government (law enforcement),"exhibitor and speaker (Deputy Director, Cyber and AI Crimes)",https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://astanatimes.com/2026/11/gitex-global-2026-to-bring-together-6000-tech-companies-startups-and-government-entities-in-dubai/ ; https://www.gitex.com/speakers-2026,y (Dubai Police HQ id 1301),n
+Dubai Electricity and Water Authority (DEWA),UAE,Utilities,exhibitor (Government of Dubai Pavilion),https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://www.wam.ae/en/article/17jz8e2-government-dubai-pavilion-brings-together-over,"y (ids 361, 362)",n
+Roads and Transport Authority (RTA),UAE,"Government, transport",exhibitor (Government of Dubai Pavilion) and partner (Joby air taxi),https://www.phoneworld.com.pk/gitex-global-2026-dubai-sovereign-ai-data-centres-robotics/ ; https://gulfnews.com/technology/consumer-electronics/tech-policy-and-investment-leaders-from-120-plus-countries-converge-on-gitex-global-2026-1.500762868 ; https://www.wam.ae/en/article/17jz8e2-government-dubai-pavilion-brings-together-over,y (id 771),n
+Dubai Municipality,UAE,Government,"exhibitor (Government of Dubai Pavilion, per WAM 2 Dec headline and search snippet; page not readable)",https://www.wam.ae/en/article/17jz8e2-government-dubai-pavilion-brings-together-over,"y (id 1288, no email)",n
+Dubai Customs,UAE,Government,exhibitor (single source),https://astanatimes.com/2026/11/gitex-global-2026-to-bring-together-6000-tech-companies-startups-and-government-entities-in-dubai/,"y (ids 698, 725)",n
+Dubai Land Department,UAE,"Government, real estate","exhibitor (Hall 23, Expo City)",https://dubailand.gov.ae/en/news-media/dubai-land-department-showcases-over-two-decades-of-digital-transformation-and-real-estate-innovation-at-gitex-global-2026/,n,n
+"Department of Government Enablement, Abu Dhabi (incl. GovDigital)",UAE,Government,"exhibitor (leads the Abu Dhabi Government pavilion) and speaker (Director, AI Factory; Director General, GovDigital)",https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/ ; https://www.gitex.com/speakers-2026,n,n
+TAMM,UAE,Government services,exhibitor (Abu Dhabi pavilion) and speaker (Director General),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/ ; https://www.gitex.com/speakers-2026,n,n
+"Department of Health, Abu Dhabi",UAE,"Government, healthcare",exhibitor (Abu Dhabi pavilion),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/,y (id 731),n
+"Department of Education and Knowledge, Abu Dhabi",UAE,"Government, education",exhibitor (Abu Dhabi pavilion),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/,n,n
+"Department of Economic Development, Abu Dhabi",UAE,Government,exhibitor (Abu Dhabi pavilion),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/,n,n
+Abu Dhabi Customs,UAE,Government,exhibitor (Abu Dhabi pavilion),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/,y (id 761),n
+"Department of Culture and Tourism, Abu Dhabi",UAE,Government,exhibitor (Abu Dhabi pavilion),https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-to-showcase-80-ai-powered-projects-and-initiatives-at-gitex-global-2026/,n,n
+"Department of Municipalities and Transport, Abu Dhabi",UAE,Government,speaker (Chairman),https://www.gitex.com/speakers-2026,n,n
+Abu Dhabi Police,UAE,Government (law enforcement),speaker (Head of Telecommunication),https://www.gitex.com/speakers-2026,n,n
+"Government of Sharjah (pavilion: 13 entities, 4 partners; entities not named in what could be read)",UAE,Government,exhibitor (Sharjah Government pavilion),https://www.wam.ae/en/article/17jmdcr-sharjah-unveils-digital-projects-gitex-global-2026,n (entities unnamed),n
+Fujairah Digital Government,UAE,Government,"listed as participant on a Gulf Business event page (search snippet only; page blocked, unconfirmed)",https://gulfbusiness.com/en/events/gitex-global/,n,n
+Department of Digital Ajman,UAE,Government,"listed as participant on a Gulf Business event page (search snippet only; page blocked, unconfirmed)",https://gulfbusiness.com/en/events/gitex-global/,n,n
+Ministry of Oil and Environment,Bahrain,"Government, energy",speaker (Chief of Information Technology),https://www.gitex.com/speakers-2026,n,n
+Mantrac Group,Egypt,Industrial equipment and services,speaker (Group Head of Data and AI),https://www.gitex.com/speakers-2026,n,n
+National Information Technology Development Agency (NITDA),Nigeria,Government,speaker (DG and CEO),https://www.gitex.com/speakers-2026,n,n
+National Identity Management Commission (NIMC),Nigeria,Government,speaker (DG and CEO),https://www.gitex.com/speakers-2026,n,n
+Lagos State Government,Nigeria,Government,"speaker (Governor; Commissioner, Innovation, Science and Technology)",https://www.gitex.com/speakers-2026,n,n
+Office of the President of Nigeria,Nigeria,Government,speaker (Senior Special Assistant to the President on Innovation),https://www.gitex.com/speakers-2026,n,n
+Flutterwave,Nigeria,"Payments, fintech",speaker (CEO and Co-Founder),https://www.gitex.com/speakers-2026,n,n
+Information Network Security Administration (INSA),Ethiopia,Government (cyber security),speaker (Director-General),https://www.gitex.com/speakers-2026,n,n

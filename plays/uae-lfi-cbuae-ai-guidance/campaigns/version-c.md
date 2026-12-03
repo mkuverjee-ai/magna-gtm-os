@@ -21,9 +21,9 @@ Hi {first_name},
 When the CBUAE's AI guidance note landed in February, most banks and insurers passed it to
 compliance as a policy update.
 
-The harder part comes later. The note says responsibility for AI cannot be outsourced, so every
-vendor model, chatbot and scoring tool in use at {company} needs an owner, a record and someone in
-risk who can challenge it.
+The harder part comes later. The note asks for governance and accountability and effective human
+oversight of AI, so every vendor model, chatbot and scoring tool in use at {company} needs an owner,
+a record and someone in risk who can challenge it.
 
 Most teams start by writing the policy. The ones that move faster start with the inventory: what AI
 is actually running, who supplies it, and where customer data goes.
