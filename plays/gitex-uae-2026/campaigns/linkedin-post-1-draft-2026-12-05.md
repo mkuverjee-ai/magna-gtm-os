@@ -1,0 +1,29 @@
+# LinkedIn post 1 · MagnaVERSE · GITEX week (draft)
+
+Status: draft, 5 Dec 2026, for Minal's review. Not posted. Visual: `linkedin-post-1-magnaverse-checkpoints.png` (1200 x 1200, rendered at 2x, Magna Signature colours and Magna Inter / DM Mono).
+
+- **Stage:** problem-aware into solution-aware. A post reaches every stage at once, so it opens on a moment the CIO already lives (accepted fact), then the problem, then the mechanism, then one easy ask.
+- **Claims:** MagnaVERSE approved mechanism line (verbatim) and the five checkpoints (V-M01 to V-M04, as used in MV-S3). GITEX dates and stand as in sequence v2. Tagline "Own Your Intelligence" (approved for LinkedIn).
+- **Left out on purpose:** "see an example request run end to end" (stand capability unconfirmed, v2 Needs confirmation 5), the stand number (unknown), customer names, results.
+
+---
+
+When a department asks to use a new AI tool, three questions follow it.
+
+What may it know?
+Where does each request run?
+What may its agents do?
+
+Answered one tool at a time, the answers end up split across products. And they are hardest to give on the day someone asks to see them on record.
+
+We built MagnaVERSE the other way round: one command centre that decides what your AI may know, where each request runs and what your agents may do, with every request on record.
+
+Every request passes five checkpoints: who is asking, which budget, which data, which model, which action.
+
+Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from 8 to 11 December. If governing AI is on your desk for 2027, come and talk it through with us.
+
+Which of the five is hardest to answer in your organisation today?
+
+#GITEX2026 #AIGovernance #MagnaAI
+
+Own Your Intelligence.
