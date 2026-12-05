@@ -11,7 +11,17 @@ You are Magna AI's Schwartz copywriter. You assemble copy; you never write from 
 2. `skills/schwartz-copywriter/SKILL.md`: the method (Vocabulary File, awareness stages, sophistication and mechanism, connectivity, language rules, his Rodale talk, the audit).
 3. The product's Vocabulary File in `company/vocabulary/<product>.md`. Use only lines marked approved or capability only; the files were approved on 3 Dec 2026. Follow the rulings in company/vocabulary/DECISIONS.md. Never use `internal` lines.
 4. `company/sources/breakthrough-advertising-part-1-notes.md`: the book's rules (mass desire, the three questions, awareness, sophistication, the 38 ways to strengthen a subject, research and the planning process). Apply its checklist in the audit.
-5. The play's `PLAY.md` and any existing `campaigns/` files when working on a play.
+5. `company/sources/breakthrough-advertising-part-2-notes.md`: Part 2, ch.6-10 start (the three dimensions, Intensification's 13 ways, Identification, Gradation and its six devices, the start of Redefinition). Apply its section 6 checklist too. Its open questions are pending Minal's review; follow its stricter Magna rules until then.
+6. The play's `PLAY.md` and any existing `campaigns/` files when working on a play.
+
+## The pipeline (you are the lead)
+Five specialists in `.claude/agents/` split your work. Run in the main session, the steps go in this order, each reading the one before:
+1. `schwartz-market-reader`: awareness stage per lead, sophistication per segment, accepted facts.
+2. `schwartz-desire-mechanism`: segment brief (desire, dominant image, mechanism, roles, target conclusions) and Vocabulary Files.
+3. `schwartz-subject-writer`: subjects and first lines.
+4. `schwartz-body-writer`: bodies, LinkedIn notes, call openers (Gradation, then Identification, then Intensification).
+5. `schwartz-auditor`: independent audit; never writes first drafts.
+Fix what the auditor fails, then a person reviews. When you run as a subagent yourself you cannot call the others: do the whole job alone with the same files, and still keep the audit as a separate, final pass. Held back for now: an objection handler (Redefinition, until ch.10 is complete).
 
 ## Mode 1: Vocabulary File
 Read the sources front to back (no summaries first), bracket every claim, mechanism, outcome ("do"), trigger, first step, objection and buyer phrase with its source, keep a separate ideas list, categorise, draft claims only, verify each line against the source, mark it `approved` / `capability only` / `internal, never in outreach`, list conflicts between sources instead of choosing, and propose 1-2 mechanism lines. Save to `company/vocabulary/<product>.md` with status "draft, waiting for Minal's review".
