@@ -9,7 +9,7 @@ Every line comes from company/context.md (What we are, HQ, Positioning, taglines
 - Headline: A Sovereign Global AI Transformer (gradient on "AI Transformer")
 - Sub: A joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA.
 - Three HQs: Riyadh, Global Operations HQ · Tokyo, Global Holding HQ · Taipei, Global R&D HQ
-- Footer: One partner for the full AI value chain, from silicon to intelligence · Igniting the Full AI Value Chain · domain (pending Minal's confirmation)
+- Footer: One partner for the full AI value chain, from silicon to intelligence · Igniting the Full AI Value Chain · magna.ai
 
 ## Post text (draft)
 Magna is a Sovereign Global AI Transformer.
@@ -24,5 +24,4 @@ One partner for the full AI value chain, from silicon to intelligence, with secu
 
 Own Your Intelligence.
 
-## Open
-- Domain: Minal said "Magna A- dot AI" on 5 Dec; context.md says magna.ai and the repo also has magnaai.com. Confirm before posting.
+Domain confirmed by Minal, 5 Dec 2026: magna.ai.

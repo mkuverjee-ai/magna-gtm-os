@@ -18,7 +18,7 @@ Read this before writing any copy. Every play inherits it.
 
 | | |
 |---|---|
-| **Company** | Magna AI, magna.ai (www.magna.ai; 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md) |
+| **Company** | Magna AI, magna.ai (www.magna.ai; 3 Dec 2026, Minal's rulings, see company/vocabulary/DECISIONS.md; reconfirmed 5 Dec 2026 over the brand guide's www.MagnaAI.com) |
 | **What we are** | A Sovereign Global AI Transformer (GAIT): a strategic joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA |
 | **HQ / team locations** | Riyadh (Global Operations HQ), Tokyo (Global Holding HQ), Taipei (Global R&D HQ). Expanding across the Gulf, Asia and beyond |
 | **Positioning** | One partner for the full AI value chain, from silicon to intelligence, with security and sovereignty built in from day one. Integrated, Sovereign, AI-Native |
