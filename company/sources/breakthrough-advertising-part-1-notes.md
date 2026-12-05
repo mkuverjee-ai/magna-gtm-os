@@ -150,8 +150,9 @@ The book's worked techniques, each with a problem, a headline and body copy:
 2. Exploit a hidden fear (coffee substitute: "Why men crack...", p.48-49).
 3. Raise an unmentionable problem by opening on a universally accepted, positive image, then
    discussing the problem frankly (deodorant: "Within the curve of a woman's arm", p.49-50).
-4. Project a hidden desire that can't be said outright, letting the imagery carry it (cigarette
-   ads using a tattooed man, p.50-51).
+4. Project a hidden desire that can't be said outright, letting the imagery carry it (the Marlboro
+   "tattoo" campaign: rugged men such as cowboys, racing drivers, parachutists; no headline
+   quoted, p.50-51).
 5. Use a shared resentment or unspoken protest to reach a far wider market than the direct promise
    could (TV-repair book: "Why haven't TV owners been told these facts?", p.51-53).
 6. Project an ultimate triumph the prospect identifies with (piano lessons: "They laughed when I sat
