@@ -20,7 +20,7 @@ We built MagnaVERSE™ the other way round: one command centre that decides what
 
 Every request passes five checkpoints: who is asking, which budget, which data, which model, and which action.
 
-Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from 8 to 11 December. If governing AI is on your desk for 2027, come and talk it through with us.
+Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from 8 to 11 December. If governing AI is on your desk for 2027, come and talk it through with us.
 
 Which of the five is hardest to answer in your organisation today?
 

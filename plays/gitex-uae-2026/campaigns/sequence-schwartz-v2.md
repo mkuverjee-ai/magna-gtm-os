@@ -24,7 +24,7 @@
 | Tracks | MagnaVERSE only | MagnaVERSE, MagnaFORGE, MagnaGALAXY, MagnaSECURE (Track D, added 3 Dec for CISOs and CROs) |
 | Audience | UAE | Gulf (UAE, Qatar, Kuwait, Bahrain, Oman) and Africa; Saudi Arabia excluded (Minal, 3 Dec) |
 | Host and link | `{{host}}`, `{{booking_link}}`, `{{stand}}` | "our team" / "one of our specialists"; one link for all tracks: https://calendly.com/minal_kuverjee-magnaai ; no stand placeholder |
-| Where | "at GITEX" | "on the Trend Micro stand at GITEX, Expo City Dubai" |
+| Where | "at GITEX" | "at stand H9-C31 at GITEX, Dubai Exhibition Centre" |
 | Dates | Fri 4, Tue 8, Thu 10, Mon 14 Dec | Mon 7, Wed 9, Thu 10, Mon 14 (Gulf) / Tue 15 (Africa) |
 | MagnaVERSE offer | offer E (two-week pilot) everywhere | follow-up 2 split by buyer (CIO/CTO: sizing, offer F; Head of Data and AI, CAIO, CDO with an agentic signal: offer E; others: the free assessment); stage 4 and 5 entries: the hands-on trial |
 | Follow-up 2 | one E3 per track | MagnaVERSE: three E3 variants with a routing line; MagnaFORGE and MagnaGALAXY: one E3 each, routing line added (Minal, 3 Dec) |
@@ -52,8 +52,8 @@
 
 ### Where and when
 
-- **Where:** "on the Trend Micro stand at GITEX, Expo City Dubai". The hall and stand number are not
-  known, so no email carries a placeholder; the Calendly booking confirmation gives the meeting point.
+- **Where:** "at GITEX, stand H9-C31, Dubai Exhibition Centre" (from Magna's own GITEX post, 5 Dec 2026; the
+  booth is listed as the TrendAI booth, but TrendAI is not named in outreach, Minal's ruling 6 Dec 2026).
 - **Magna on the stand:** Tuesday 8 to Friday 11 December 2026.
 - **Booking:** one link for all tracks, Minal's: https://calendly.com/minal_kuverjee-magnaai . Hosts are
   never named in copy: "our team", "one of our specialists".
@@ -179,7 +179,7 @@ This is MV-E1: see B.3.
 >
 > MagnaVERSE works the other way round: one command centre that decides what your AI may know, where each request runs and what your agents may do. Every request passes five checkpoints: who is asking, which budget, which data, which model, which action.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would it help the brief for that role to see an example request run end to end there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it help the brief for that role to see an example request run end to end there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -203,7 +203,7 @@ This is MV-E1: see B.3.
 >
 > The easiest next step is a hands-on MagnaVERSE trial: your team signs in with its own work accounts, with no separate password, and tries it on your own requests in plain language.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would you like to set up the trial with them there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would you like to set up the trial with them there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -217,13 +217,13 @@ This is MV-E1: see B.3.
 
 *Lead fact used (fictional):* Omar replied on 1 Dec 2026: "Happy to see a demo at GITEX."
 
-**Subject:** times on the Trend Micro stand
+**Subject:** times at stand H9-C31
 
 > Hi Omar,
 >
 > Thank you, glad to set it up.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
 >
 > In the session, one of our specialists will run an example request end to end, so you can watch it pass each checkpoint and see the record it leaves: who asked, which data, which model and what it cost. If your team then wants to try it, a hands-on trial can follow.
 >
@@ -251,7 +251,7 @@ This is MV-E1: see B.3.
 >
 > MagnaVERSE answers all three from one command centre, with every request on record.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? Any open slot is here: https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? Any open slot is here: https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -273,7 +273,7 @@ This is MV-E1: see B.3.
 >
 > MagnaVERSE keeps it in one command centre. Every request passes five checkpoints: who is asking, which budget, which data, which model, which action. Your branch staff notice none of this; you keep a complete record.
 >
-> We are on the Trend Micro stand at GITEX until Friday. Would it help to watch one request go through all five with one of our specialists? https://calendly.com/minal_kuverjee-magnaai
+> We are at GITEX, stand H9-C31, until Friday. Would it help to watch one request go through all five with one of our specialists? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -301,7 +301,7 @@ Subject, first two paragraphs, note and stand line are the same in all three; on
 >
 > The first step we suggest is a free sizing of the AI system your first production use case needs, on-premises and in-country, so you know what it takes for your agents to run on your own machines.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth starting the sizing with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth starting the sizing with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -319,7 +319,7 @@ Subject, first two paragraphs, note and stand line are the same in all three; on
 >
 > The first step we suggest is a free two-week governed-agent pilot in one department, every action logged. You choose the department.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth scoping the pilot with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth scoping the pilot with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -337,7 +337,7 @@ Subject, first two paragraphs, note and stand line are the same in all three; on
 >
 > The first step we suggest is a free assessment: a workshop, a review of the AI systems you run today, and a costed plan. We pick the first use case together.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth scoping the assessment with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth scoping the assessment with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -398,7 +398,7 @@ Subject, first two paragraphs, note and stand line are the same in all three; on
 |---|---|
 | 1 Unaware | "Omar, I'm calling from Magna AI and I'll be brief. When a department at ExampleBank asks to use a new AI tool, who decides what it may see and what it may do? That's the one thing I wanted to ask you." |
 | 2 Problem-aware | "Omar, I'm calling from Magna AI. I read about the AI assistants going into your branches *(fictional)*. Once they're live, the question becomes what they may know and do, on record. Is that on your desk yet?" |
-| 3 Solution-aware | "Omar, I'm calling from Magna AI. I saw the Head of AI Governance role *(fictional)*. Most tools cover part of it; ours puts every request through five checkpoints in one command centre. Would it help to see one run on the Trend Micro stand this week?" |
+| 3 Solution-aware | "Omar, I'm calling from Magna AI. I saw the Head of AI Governance role *(fictional)*. Most tools cover part of it; ours puts every request through five checkpoints in one command centre. Would it help to see one run at stand H9-C31 this week?" |
 | 4 Product-aware | "Omar, I'm calling from Magna AI; you spoke with our team on 19 November *(fictional)*. One thing only: a hands-on MagnaVERSE trial, where your team signs in with its own accounts and tries it on your own requests. Would that be useful?" |
 | 5 Most aware | "Omar, I'm calling from Magna AI, thank you for your reply. Only to fix a time on the stand: would Wednesday or Thursday suit you better?" |
 
@@ -470,7 +470,7 @@ This is MF-E1: see A.3.
 >
 > Magna AI is a joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA.
 >
-> If you are travelling to Dubai for GITEX, would it help to walk through the architecture against your RFQ with one of our specialists on the Trend Micro stand, Tuesday 8 to Friday 11 December? https://calendly.com/minal_kuverjee-magnaai
+> If you are travelling to Dubai for GITEX, would it help to walk through the architecture against your RFQ with one of our specialists at stand H9-C31, Tuesday 8 to Friday 11 December? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -494,7 +494,7 @@ This is MF-E1: see A.3.
 >
 > The first step we suggest is a free sizing of the AI system your first production use case needs, on-premises and in-country. It starts from your biggest model, how many people use it at once and which data must stay in the building.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would you like to start the sizing there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would you like to start the sizing there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -508,13 +508,13 @@ This is MF-E1: see A.3.
 
 *Lead fact used (fictional):* Amara replied on 1 Dec 2026: "Let's meet at GITEX to discuss infrastructure."
 
-**Subject:** times on the Trend Micro stand
+**Subject:** times at stand H9-C31
 
 > Hi Amara,
 >
 > Thank you, glad to set it up.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
 >
 > In the session, one of our specialists will go through the three things that size your first AI system: your biggest model, how many people use it at once, and which data must stay in the building.
 >
@@ -544,7 +544,7 @@ This is MF-E1: see A.3.
 >
 > For context, Magna AI is a joint venture of Trend Micro and Wistron, in strategic partnership with NVIDIA.
 >
-> If you are travelling to Dubai for GITEX, our team is on the Trend Micro stand at Expo City Dubai from Tuesday 8 to Friday 11 December. Would it be useful to compare notes there? https://calendly.com/minal_kuverjee-magnaai
+> If you are travelling to Dubai for GITEX, our team is at stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it be useful to compare notes there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -566,7 +566,7 @@ This is MF-E1: see A.3.
 >
 > MagnaFORGE arrives with the software and security already on it, from one partner accountable for the software, the compute, the facility and the operation. Because it is one architecture from an office server to an AI factory, you start at the size your first workload needs and grow without changing platforms.
 >
-> We are on the Trend Micro stand at GITEX until Friday. Would it help to walk through the architecture with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
+> We are at GITEX, stand H9-C31, until Friday. Would it help to walk through the architecture with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -590,7 +590,7 @@ This is MF-E1: see A.3.
 >
 > The first step we suggest is a free sizing of the AI system your first production use case needs, on-premises and in-country.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth starting the sizing with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth starting the sizing with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -624,7 +624,7 @@ This is MF-E1: see A.3.
 
 | Where | Gulf | Africa |
 |---|---|---|
-| Touch 1 GITEX line (MF-E1, MF-S3) | "If you are at GITEX this week, our team is on the Trend Micro stand at Expo City Dubai ..." | as written above ("If you are travelling to Dubai for GITEX ...") |
+| Touch 1 GITEX line (MF-E1, MF-S3) | "If you are at GITEX this week, our team is at stand H9-C31, Dubai Exhibition Centre, ..." | as written above ("If you are travelling to Dubai for GITEX ...") |
 | Touch 1 credibility line (MF-S1, S3, S4, E1) | optional; drop it if the email runs long | keep |
 | Government and national-infrastructure buyers (MF-E1, after the mechanism) | "Sovereign here means the data, the models and the hardware stay in your country and under your control." | same |
 | MF-E3 proof | government: "Magna builds and operates sovereign AI factories" | same |
@@ -649,7 +649,7 @@ This is MF-E1: see A.3.
 |---|---|
 | 1 Unaware | "Amara, I'm calling from Magna AI and I'll be brief. Before ExampleTel orders GPUs for AI, who decides how big the biggest model is and what may leave the building? That's the one thing I wanted to ask you." |
 | 2 Problem-aware | "Amara, I'm calling from Magna AI. I read about the new data centre in Nairobi *(fictional)*. The hard number in a plan like that is the GPU count. Has it been fixed yet, or is it still open?" |
-| 3 Solution-aware | "Amara, I'm calling from Magna AI. I saw the RFQ for GPU servers *(fictional)*. A server on its own leaves the software and security to assemble; ours arrives with both on it. Would a walk-through on the Trend Micro stand at GITEX help?" |
+| 3 Solution-aware | "Amara, I'm calling from Magna AI. I saw the RFQ for GPU servers *(fictional)*. A server on its own leaves the software and security to assemble; ours arrives with both on it. Would a walk-through at stand H9-C31 at GITEX help?" |
 | 4 Product-aware | "Amara, I'm calling from Magna AI; you met our team at LEAP 2026 *(fictional)*. One thing only: a free sizing of the AI system your first production use case needs, on-premises and in-country. Would that be useful?" |
 | 5 Most aware | "Amara, I'm calling from Magna AI, thank you for your reply. Only to fix a time on the stand: would Wednesday or Thursday suit you better?" |
 
@@ -718,7 +718,7 @@ This is MG-E1: see C.3.
 >
 > MagnaGALAXY puts both in one place: every worker gets an agentic workspace for documents, slides, mail and company knowledge, and the AI in it uses only what your organisation grants.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would it help the tender team to see the workspace there with one of our specialists? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it help the tender team to see the workspace there with one of our specialists? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -742,7 +742,7 @@ This is MG-E1: see C.3.
 >
 > The first step we suggest is an AI workspace pilot for one of your teams. You choose the team; your organisation decides what the AI may use.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would you like to choose the team with them there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would you like to choose the team with them there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -756,13 +756,13 @@ This is MG-E1: see C.3.
 
 *Lead fact used (fictional):* Layla replied on 1 Dec 2026: "We would like to see the workspace at GITEX."
 
-**Subject:** times on the Trend Micro stand
+**Subject:** times at stand H9-C31
 
 > Hi Layla,
 >
 > Thank you, glad to set it up.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
 >
 > In the session, one of our specialists will show you the workspace your people would open each day, and how the AI in it uses only what your organisation grants.
 >
@@ -790,7 +790,7 @@ This is MG-E1: see C.3.
 >
 > MagnaGALAXY gives every worker one agentic workspace, and the AI in it uses only what your organisation grants.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -812,7 +812,7 @@ This is MG-E1: see C.3.
 >
 > MagnaGALAXY starts from the work: documents, slides, mail and company knowledge in one agentic workspace. The AI in it searches only what each person may see, so a claims handler and an HR officer can ask the same question and each get an answer from what they are allowed to read.
 >
-> We are on the Trend Micro stand at GITEX until Friday. Would it help to see the workspace with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
+> We are at GITEX, stand H9-C31, until Friday. Would it help to see the workspace with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -836,7 +836,7 @@ This is MG-E1: see C.3.
 >
 > The first step we suggest is an AI workspace pilot for one of your teams. You choose the team; your organisation decides what the AI may use.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth choosing the team with our specialists there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth choosing the team with our specialists there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -894,7 +894,7 @@ This is MG-E1: see C.3.
 |---|---|
 | 1 Unaware | "Layla, I'm calling from Magna AI and I'll be brief. When everyone at ExampleInsure has an AI assistant, who decides what it may read? That's the one thing I wanted to ask you." |
 | 2 Problem-aware | "Layla, I'm calling from Magna AI. I read that every employee gets AI tools next year *(fictional)*. Once they do, the question is what each assistant may read. Is that already decided?" |
-| 3 Solution-aware | "Layla, I'm calling from Magna AI. I saw the tender for a staff AI assistant *(fictional)*. Ours puts the workspace and the rules in one place: the AI uses only what you grant. Would it help to see it on the Trend Micro stand this week?" |
+| 3 Solution-aware | "Layla, I'm calling from Magna AI. I saw the tender for a staff AI assistant *(fictional)*. Ours puts the workspace and the rules in one place: the AI uses only what you grant. Would it help to see it at stand H9-C31 this week?" |
 | 4 Product-aware | "Layla, I'm calling from Magna AI; you met our team at LEAP 2026 *(fictional)*. One thing only: an AI workspace pilot for one of your teams. Which team would you start with?" |
 | 5 Most aware | "Layla, I'm calling from Magna AI, thank you for your reply. Only to fix a time on the stand: would Wednesday or Thursday suit you better?" |
 
@@ -964,7 +964,7 @@ This is MS-E1: see D.3.
 >
 > One company policy drives all four, and every scan, test and decision leaves evidence.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would it help the brief for that role to walk through the four stages there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it help the brief for that role to walk through the four stages there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -988,7 +988,7 @@ This is MS-E1: see D.3.
 >
 > The first step we suggest is a free AI security governance review: a gap assessment against your regulator's AI and data rules.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would you like to scope the review with them there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would you like to scope the review with them there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -1004,13 +1004,13 @@ This is MS-E1: see D.3.
 
 *Lead fact used (fictional):* Yousef replied on 1 Dec 2026: "Happy to see how it works at GITEX."
 
-**Subject:** times on the Trend Micro stand
+**Subject:** times at stand H9-C31
 
 > Hi Yousef,
 >
 > Thank you, glad to set it up.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai . The booking confirmation gives you the meeting point on the stand.
 >
 > In the session, one of our specialists will take one AI app through the four stages, from the scan before it runs to the red-team gate and the guard once it is live, and show you the evidence each step leaves.
 >
@@ -1038,7 +1038,7 @@ This is MS-E1: see D.3.
 >
 > MagnaSECURE sets one company policy that follows each AI app from the first prompt to production, with evidence for every decision.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -1060,7 +1060,7 @@ This is MS-E1: see D.3.
 >
 > Your teams keep their pace, because the checks travel with the application, and every scan, test and decision leaves evidence your security and engineering teams can use.
 >
-> We are on the Trend Micro stand at GITEX until Friday. Would it help to walk through the four stages with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
+> We are at GITEX, stand H9-C31, until Friday. Would it help to walk through the four stages with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -1088,7 +1088,7 @@ Subject, first two paragraphs and stand line are the same in both; only the offe
 >
 > The first step we suggest is a free AI security governance review: a gap assessment against your regulator's AI and data rules.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth scoping the review with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth scoping the review with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -1106,7 +1106,7 @@ Subject, first two paragraphs and stand line are the same in both; only the offe
 >
 > The first step we suggest is a free assessment: a workshop, a review of the AI systems you run today, and a costed plan.
 >
-> We are on the Trend Micro stand until tomorrow, Friday. Would it be worth scoping the assessment with our team there? https://calendly.com/minal_kuverjee-magnaai
+> We are at stand H9-C31 until tomorrow, Friday. Would it be worth scoping the assessment with our team there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -1174,7 +1174,7 @@ Subject, first two paragraphs and stand line are the same in both; only the offe
 |---|---|
 | 1 Unaware | "Yousef, I'm calling from Magna AI and I'll be brief. When your engineers ship an AI app or agent, what evidence does security get about how it was tested? That's the one thing I wanted to ask you." |
 | 2 Problem-aware | "Yousef, I'm calling from Magna AI. I read about the customer AI assistant your engineers are building *(fictional)*. As it goes live, how is security keeping pace with it?" |
-| 3 Solution-aware | "Yousef, I'm calling from Magna AI. I saw the Head of AI Security role *(fictional)*. Ours runs one policy across four stages, from the first scan to the guard in production, with evidence at each. Would a walk-through on the Trend Micro stand this week help?" |
+| 3 Solution-aware | "Yousef, I'm calling from Magna AI. I saw the Head of AI Security role *(fictional)*. Ours runs one policy across four stages, from the first scan to the guard in production, with evidence at each. Would a walk-through at stand H9-C31 this week help?" |
 | 4 Product-aware | "Yousef, I'm calling from Magna AI; you met our team at LEAP 2026 *(fictional)*. One thing only: a free AI security governance review, a gap assessment against your regulator's AI and data rules. Would that be useful?" |
 | 5 Most aware | "Yousef, I'm calling from Magna AI, thank you for your reply. Only to fix a time on the stand: would Wednesday or Thursday suit you better?" |
 
@@ -1219,7 +1219,7 @@ LinkedIn notes: all under 300 characters (longest: 223 characters).
 2. **MagnaFORGE sizing lines rest partly on planning-grade sources.** "Sized from your models and your users, not from a budget line" (F-M10, F-M11, F-T04) and "one partner accountable for the software, the compute, the facility and the operation" (F-M22) are "IVP only" in the Vocabulary File; each is backed by a second line from the service catalogue (F-M37, F-O13, F-O14). Used in MF-S1, S3, E1, E2, E3. "The hardware ... yours" in MF-E4 rests on F-M25 (IVP only) with F-O06 and F-X02 from current decks.
 3. **MagnaGALAXY pilot terms.** context.md lists "an AI workspace pilot for one team" but not whether it is free or how long it runs. The copy states neither. If it is free, MG-S4 and MG-E3 can say "a free AI workspace pilot for one of your teams".
 4. **MagnaGALAXY permission image** (MG-E2: "searches only what each person may see"): comes from MagnaVERSE's checkpoint 3 (V-M08), which governs the AI in MagnaGALAXY (GA-M05, GA-M06). Confirm it holds for the workspace as sold.
-5. **What can be shown on the stand.** MV-S3, MV-E2, MV-S5 promise an example request run end to end; MG-S3, MG-E2, MG-S5 promise to show the workspace; MF-S3, MF-E2 promise an architecture walk-through. Confirm the team can do each on the Trend Micro stand.
+5. **What can be shown on the stand.** MV-S3, MV-E2, MV-S5 promise an example request run end to end; MG-S3, MG-E2, MG-S5 promise to show the workspace; MF-S3, MF-E2 promise an architecture walk-through. Confirm the team can do each at stand H9-C31.
 6. **Hands-on trial wording** (MV-S4, MV-S5, MV-E4 variant): built from the trial FAQ (sign in with your own work account, no separate password, plain-language requests). No length is stated, as ruled.
 7. **"Secured by Trend Micro"** is used in MV-S4 only (ruling 7). It is not used for MagnaFORGE or MagnaGALAXY, where no Vocabulary line supports it.
 8. **Arabic.** Used only for MagnaVERSE (Gulf variant line). No MagnaFORGE or MagnaGALAXY line supports a language claim.

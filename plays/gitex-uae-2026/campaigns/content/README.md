@@ -1,7 +1,7 @@
 # GITEX 2026 MagnaVERSE: supporting posts and ads, one per awareness stage (test, 5 Dec 2026)
 
 Test examples for the campaign builder's Content step mock (https://claude.ai/artifact/6DyX76quPzzZr5ScYruuJP). Not for posting.
-Made from this campaign only: MagnaVERSE, GITEX, Trend Micro stand, Expo City Dubai, 8 to 11 December. Facts from company/context.md.
+Made from this campaign only: MagnaVERSE, GITEX, stand H9-C31, Dubai Exhibition Centre, 8 to 11 December. Facts from company/context.md.
 
 | Stage | Image headline |
 |---|---|

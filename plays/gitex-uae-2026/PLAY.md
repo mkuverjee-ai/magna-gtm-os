@@ -13,7 +13,7 @@
 
 ## Why this segment, why now
 
-GITEX Global runs 7-11 December 2026 at Expo City Dubai, and Magna is showcasing the full portfolio
+GITEX Global runs 7-11 December 2026 (expo 8-11 Dec at Dubai Exhibition Centre, Expo City Dubai; Magna at stand H9-C31), and Magna is showcasing the full portfolio
 with emphasis on MagnaFORGE, MagnaVERSE and MagnaGALAXY. Buyers plan their GITEX meetings in the week
 before; a named product, one clear pain and a booking link with a named Magna expert gives them a
 reason to book.
@@ -56,7 +56,7 @@ has worked Monday to Friday since 2022. This play uses UAE days; confirm.
    already hold leads, and how many per track?
 2. **Booking links** for Seb, Thomas and Tayyar, and who takes which track (suggested: MagnaFORGE to one,
    MagnaVERSE and MagnaGALAXY to the others, or one shared round-robin link).
-3. **Stand number and hall** at GITEX, for the `{{stand}}` line.
+3. ~~**Stand number and hall**~~ Resolved 6 Dec 2026: stand H9-C31, Dubai Exhibition Centre (TrendAI booth; TrendAI not named in outreach). All 327 drafts and the 160 leads in the Instantly draft campaigns updated; backup in n8n table gitex_stand_backup_20261206.
 4. **Proof line:** Lisiane wrote "7 lines of offering with signed commitments across five markets". The
    deck says "Five lines of offering, backed by signed commitments across five markets" (and separately
    "seven products" and "seven business models"). Which number is right? It is also not on the approved

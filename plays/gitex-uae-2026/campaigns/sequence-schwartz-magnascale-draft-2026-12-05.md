@@ -31,7 +31,7 @@
 | **Target conclusions (in order)** | 1. Moving AI from pilots to production is a question of order: which use cases first. 2. The order is hard to defend one project at a time. 3. A baseline of where you stand gives the order. 4. MagnaSCALE's maturity scan gives that baseline as a scorecard and a prioritised plan. 5. Talking to the team at GITEX is an easy first step. |
 | **Dominant image** | The scorecard and the prioritised plan: one answer the board can fund. |
 
-**Stand paragraph (as v2):** "Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from
+**Stand paragraph (as v2):** "Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from
 Tuesday 8 to Friday 11 December." Booking link: https://calendly.com/minal_kuverjee-magnaai . No
 meeting-point sentence: the hall and stand are unknown.
 
@@ -96,7 +96,7 @@ meeting-point sentence: the hall and stand are unknown.
 >
 > MagnaSCALE starts with a maturity scan that leaves you a scorecard and a prioritised plan to move your AI from pilots to production.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? Any open slot is here: https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. If you are at GITEX this week, would it be useful to compare notes? Any open slot is here: https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -128,7 +128,7 @@ meeting-point sentence: the hall and stand are unknown.
 >
 > MagnaSCALE starts from where you stand: a maturity scan that leaves you a scorecard and a prioritised plan to move your AI from pilots to production. It looks at vision and strategy, people and skills, governance and process, data and technology, and the impact of your use cases, then scores each candidate on value and feasibility.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would it be useful for that RFP to walk through how the scan works with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it be useful for that RFP to walk through how the scan works with one of our specialists there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -160,7 +160,7 @@ meeting-point sentence: the hall and stand are unknown.
 >
 > The first step we suggest is a free assessment: a workshop, a review of the AI systems you run today, and a costed plan.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. Would it be worth scoping the assessment with them there? https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. Would it be worth scoping the assessment with them there? https://calendly.com/minal_kuverjee-magnaai
 >
 > Thanks,
 
@@ -178,7 +178,7 @@ meeting-point sentence: the hall and stand are unknown.
 
 | | Subject | Way (Part 1, ch.4) | Why she opens it | First line |
 |---|---|---|---|---|
-| **Pick** | times on the Trend Micro stand | 25 · Offer information inside the email itself | Exactly what she asked for: when and where | Thank you, glad to set it up. |
+| **Pick** | times at stand H9-C31 | 25 · Offer information inside the email itself | Exactly what she asked for: when and where | Thank you, glad to set it up. |
 | | your time slot at GITEX | 34 · Address the prospect directly | Plain and about her | Thank you, glad to set it up. |
 | | picking a time at GITEX | 13 · Give information on how to achieve it | Tells her the one thing to do | Thank you, glad to set it up. |
 
@@ -188,7 +188,7 @@ meeting-point sentence: the hall and stand are unknown.
 >
 > Thank you, glad to set it up.
 >
-> Our team is on the Trend Micro stand at GITEX, Expo City Dubai, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai
+> Our team is at GITEX, stand H9-C31, Dubai Exhibition Centre, from Tuesday 8 to Friday 11 December. You can pick any open slot here: https://calendly.com/minal_kuverjee-magnaai
 >
 > In the session, one of our specialists will go through what the maturity scan looks at and what you leave with: a scorecard of where your AI stands and a prioritised plan to move it from pilots to production.
 >
