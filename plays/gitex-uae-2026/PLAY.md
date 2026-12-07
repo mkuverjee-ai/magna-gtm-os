@@ -78,3 +78,10 @@ has worked Monday to Friday since 2022. This play uses UAE days; confirm.
 
 - 2026-11-30: play started from Lisiane's brief. Copy drafted in `campaigns/sequence.md`. Nothing loaded
   or sent.
+- 2026-12-07: Minal approved sequence v3 (`campaigns/sequence-schwartz-v3.md`). Applied by rule (37 exact-text
+  rules, track- and country-gated) to all 327 GITEX rows in outbound_leads and to the 312 leads in the two
+  Instantly drafts (Gulf, Africa); Instantly bodies rebuilt from the table text so both match exactly.
+  Every row and lead backed up first in n8n table gitex_v3_backup_20261207, campaign schedules too.
+  Schedules set: Gulf 14:00-15:30 Dubai Mon 7 / Wed 9 / Thu 10 / Mon 14; Africa 16:00-17:30 Dubai
+  Mon 7 / Wed 9 / Thu 10 / Tue 15. Both still drafts: going live waits for Minal's "launch it".
+  Not loaded: 6 approved + 8 pending_review rows (not in Instantly).
