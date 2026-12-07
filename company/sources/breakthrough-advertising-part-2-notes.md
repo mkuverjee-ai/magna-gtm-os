@@ -1,13 +1,13 @@
 # Breakthrough Advertising, Part 2: working rules for Magna outbound
 
-Source: Eugene Schwartz, *Breakthrough Advertising*, French edition, pages 98-240: chapters 6-12 and
-the start of chapter 13. These are paraphrased rules, not a transcription. Page numbers are the
+Source: Eugene Schwartz, *Breakthrough Advertising*, French edition, pages 98-288: chapters 6-14 and
+the epilogue. These are paraphrased rules, not a transcription. Page numbers are the
 French edition's. Part 1 (introduction and chapters 1-5, p.11-98) is in
 `breakthrough-advertising-part-1-notes.md`.
-Checked against the photos on 5 Dec 2026 (p.98-200) and 7 Dec 2026 (p.201-240); Minal's review of the open questions is pending. Text stops at p.240 in chapter 13.
+Checked against the photos on 5 Dec 2026 (p.98-200) and 7 Dec 2026 (p.201-288); Minal's review of the open questions is pending. The photographed text ends with the epilogue on p.288.
 Chapters: ch.6 p.98, ch.7 (Intensification) p.103, ch.8 (Identification) p.143, ch.9 (Gradation)
 p.168, ch.10 (Redefinition) p.197, ch.11 (Mechanisation) p.212, ch.12 (Concentration) p.222,
-ch.13 (Camouflage) p.236.
+ch.13 (Camouflage) p.236, ch.14 (Les dernières retouches, final touches) p.248, epilogue p.286.
 
 `company/context.md` overrides everything here, and `skills/schwartz-copywriter/SKILL.md` section 8
 says what we drop from Schwartz. He wrote long consumer mail order; every rule below is restated for
@@ -487,9 +487,7 @@ questions a habit, loosens a loyalty and tries you, the job is done, whatever th
   dreaded part", with both halves approved.
 - *Authority, documentary proof and testimonials* from the examples stay out (context.md NEVER 2-3).
 
-## 8. Camouflage (chapter 13, start only, p.236-240)
-
-**Chapter incomplete:** the photographed text stops at p.240, after the first of three announced ways.
+## 8. Camouflage (chapter 13, p.236-248)
 
 **How to borrow credibility (p.236).** After five ways of *building* credibility, a different one:
 borrowing it where society has already placed it.
@@ -509,8 +507,40 @@ out the ad in its own conventions. The example: one book ad, generic in-house la
 success, then the same text adapted point by point to a business daily's editorial style, repeated
 monthly without losing effect. Five changes: the paper's own headline type (nothing that signals
 "this is an ad: beware"); its old-fashioned double subheads; its rule lines; its subhead placement;
-a line drawing instead of a photo, because the paper prints no photos of people. Ways 2 and 3 come
-after p.240.
+a line drawing instead of a photo, because the paper prints no photos of people. The book says the
+adapted version had about twice the credibility, pull and life of the same text in a standard
+layout, and that it is worth doing for every important medium (p.243).
+
+**Way 2, phraseology (p.243-245).** Some media repeat stock expressions until those expressions carry
+credibility of their own. A newspaper piece has a dateline, a city and sometimes a byline; an ad that
+opens with them reads as a report, not a sales pitch. The same applies to every medium:
+- **Direct mail:** find the kinds of mail the prospect always opens (the book lists refund cheques,
+  official or government mail, dividend notices, confidential reports, high-end newsletters) and
+  write in their manner.
+- **Radio and TV:** the news format and its sound (the presenter's short rhythmic sentence, the
+  analyst's tone, the documentary feel).
+- Study the channels people trust, adopt their tone, rhythm, style and sincerity, and let the ad
+  blend in with no jolt. "Camouflage them" (p.245).
+
+**Way 3, ambiance (p.245-248).** People instinctively trust editorial style and meet advertising
+language with deep scepticism; ad language, by its look alone, triggers distrust. Besides borrowing
+the host's vocabulary, two styles escape the "hard sell" stereotype:
+- **Understatement, moderation of tone (p.245-247):** simplicity; no flashy words; fewer adjectives
+  than the reader expects; no superlatives; short sentences that fall away rather than rise at the
+  end. The book's model is the Volkswagen ads: count nouns against adjectives per sentence; gentle
+  self-mockery; say it softly, then stop. One full ad sells a single advantage over rivals in a few
+  plain lines. It recommends studying the old ads of Claude Hopkins and John E. Kennedy for the same
+  force of sincerity without humour or fantasy. Few ads are written this way, which makes them work
+  better; it does not solve every problem, but where it fits, notably in continuous campaigns, it is
+  formidably effective.
+- **Total Sincerity (p.247-248):** extreme honesty, **stating the flaws of the offer first**, so the
+  advantages, when they come, are believed far more. Because classic ads never criticise their own
+  product, this has great emotional impact, especially in crowded markets. The example, a career
+  book among a hundred rivals, addresses only the man who wants the presidency of his company and
+  will make the sacrifices; it says it is a private ad not meant for 99 men out of 100. Its
+  non-advertising words ("incredible sacrifices", "this ad demands", "excessive pride") set it
+  apart from the ads around it. Chapter 14 shows how this tone can give a modest promise great
+  impact; it earns almost the credibility of a factual article.
 
 *Magna adaptation:*
 - *Read for our channels:* a cold email reads like a plain note between two professionals (plain
@@ -518,9 +548,247 @@ after p.240.
   follows the platform's native format and rules.
 - *Limit:* we borrow the channel's **format**, never a third party's identity. Never imitate a news
   outlet, regulator or event organiser, never disguise an ad as editorial, and always keep it clear
-  the message is from Magna.
+  the message is from Magna. The book's direct-mail list (official mail, refund cheques, dividend
+  notices) is **not** used: dressing a message as official or financial mail would mislead.
+- *Phraseology for cold email:* the trusted form is a short note from one professional to another:
+  their sector's own words (buyer-language file), no marketing phrases.
+- *Understatement is our default register* and matches context.md's avoid list: no superlatives,
+  few adjectives, short plain sentences that end flat, one advantage per message, then stop.
+- *Total Sincerity is not used* until Minal rules (open question 13). We may not invent a flaw, and
+  any limit we state must be true and approved. A qualifying line in the "not for everyone" spirit
+  is likewise held until ruled.
 
-## 9. Checklist added to the audit (body copy)
+## 9. Final touches (chapter 14, "Les dernières retouches", p.248-285)
+
+**Review (p.248-250).** Part 1 was about finding the headline; Part 2 about exploiting it: leading the
+prospect from the interest and curiosity the headline woke to a growing conviction that the product
+has what he wants. The body does this through three routes: intensify desire, create a role he wants
+to identify with, and build the structure that creates credibility; three emotional levels: Desire,
+Identification, Credibility. The last challenge: **assemble** all these promises, images, devices
+and structures into one coherent whole that holds attention from start to end. Having taken ads
+apart, now put them back together, fluently and persuasively. The chapter formalises the
+complementary devices as practical rules.
+
+### 9.1 Verification: how to bring in proof and authority (p.250-255)
+
+- **Proof** is the most obvious credible copy: statistics, tests, testimonials, recognised
+  authorities, market trends, documents, quality labels, prizes: any fact, **anywhere in the text**,
+  that shows the product does what you say. **Where the proof sits matters as much as what it says**
+  (p.250).
+- No special rules for wording proof, except: **as short, punchy and precise as possible**. And proof
+  is selling copy like every other word: it must not merely prove, it must make the prospect want to
+  read each word and want the product more at the end of each sentence (p.250-251).
+- **Where, when, how much (p.251):** the questions (where to place it, how many proofs, when to leave
+  them out, when they get boring or so many they stop being believed) have one answer: **proof, like
+  a promise, works best when the reader unconsciously demands it and is ready to accept it as
+  necessary and logical.** The more you prepare the ground, the stronger it is. "Everything else is
+  application."
+- **The four positioning processes (p.252)** each strengthen proofs as well as promises, and each has
+  a strategic moment where proof has twice the impact: Gradation (chain of acceptances ending in the
+  reader's own demand), Redefinition (removing preconceived objections by a new definition),
+  Mechanisation (verbal proof it works), Concentration (verbal proof the others do not do it as
+  well).
+- **Stack proof on credibility already won (p.252-253):** after the point-by-point plug comparison,
+  the writer could have restated the promise, asked for the order or offered the guarantee; instead
+  he added an authority proof at that exact moment, strengthening both what came before and what
+  followed. Two strong elements placed together at the right moment give far more than the same two
+  scattered: **in copy, 1 + 1 can often equal 10** (p.253).
+- **Gradation example (p.253-254):** in the TV-repair ad, the manufacturer's test rooms are mentioned
+  exactly when the reader is silently begging for a solution to the problems the text kept
+  intensifying. The same proof, earlier, would have been dull statistics; at that moment it becomes
+  dramatic, and the reader studies every word.
+- **Documentation is intrinsically boring; your job is to give it emotion (p.254):** stage it, build
+  a scenario in the reader's mind in which the proof is the hero, so the statistics become
+  indispensable to the result he wants.
+- **Three terms (p.254-255):** *Documentation* = proof by statistics, facts, tests. *Mechanisation* =
+  verbal, logical proof that it works; it needs no outside documents, it stands on logic and
+  structure. *Verification* = the process of arranging the documentation in the text for immediate
+  acceptance and maximum emotional impact.
+- **Stop treating proof as a box ("the proof here") (p.255):** documentation is one element among
+  others (promises, credibility words, rhythm generators, clarifiers, image and emotion triggers),
+  all to be interwoven side by side.
+
+### 9.2 Reinforcement: how to make 2 promises do the work of 4 (p.255-257)
+
+- **First rule of all copy: it creates emotional impact (p.255).** Even in credibility passages and
+  documented proof, every word should carry an image, a sensation, an emotion.
+- **Combined emotions multiply (p.255-256):** two emotional images skilfully combined can have the
+  impact of four, or "ten times" either one alone. The Avis campaign: "We try harder" became far
+  stronger joined to its reason, "because we're only number two". The book defines a form of
+  creativity as **combining independent images into a new unit much stronger than their sum**; that
+  is how new words, slogans, concepts and headlines are born. The job is to do it image after image,
+  through the body.
+- **Example (p.256-257):** the presidency ad admits its book's flaws (first book, not an experienced
+  writer, not for literary quality), then states that some chapters hold truths never seen written
+  down. The frank first paragraph makes the second far more credible. **Copywriting is largely the
+  search for such juxtapositions**: build each claim on the one before, so each makes the next
+  stronger, more intense or more believable. Reread chapters 9-13 and mark these junctions.
+
+### 9.3 Interweaving (Entrelacement): fusing emotion, image and logic in one sentence (p.257-261)
+
+- **Not a mechanical method (p.257-259).** The analysis can make writing sound like assembling parts
+  (nail a promise here, a credibility line there, a dose of identification on top). That is not what
+  the book advocates, and it does not work. The model is a golf coach: he stops you, corrects your
+  grip, you feel clumsy, you keep practising, and the new swing becomes intuitive and better than
+  before. The aim is to move from **Creativity no.1 to Creativity no.2**: both intuitive, but the
+  second has absorbed the devices through a "New Clumsiness" leading to a "New Capacity".
+- **Walter S. Campbell's principle (p.259-260)** (the book recommends his *Writing Non-Fiction*):
+  even in the most factual reporting, no sentence is effective with bare facts alone; it must also
+  carry emotion, an evaluation, an importance for the reader. **So each sentence should hold not only
+  a promise, an image or logic, but as far as possible all three at once,** woven so the threads can
+  hardly be told apart.
+- **Examples (p.260-261):** in the plug ad, one comparison sentence carries six disadvantages of the
+  old plug and the next carries five promises of the new one. Another sentence is annotated element
+  by element: a tone marker ("and, most important"), an authority ("these experts"), scientific
+  language ("have discovered"), the main promise and its repetition (no need to be a handyman or a
+  technician), an ease promise, and a word that condenses all earlier claims ("these performances").
+- **Not done consciously (p.261):** the writer knew the principle, had practised it, and used it
+  intuitively. Exercise: see how many emotions you can fit in one sentence, paragraph, sequence.
+
+### 9.4 Sensitivity: giving the reader what he expects at each step (p.262-277)
+
+- **When to stop (p.262):** stacking promise on promise, identification on identification,
+  documentation on documentation, when does it become too much and the reader want a new image, a
+  new promise or the conclusion? When do you start to oversell? (Chapter 11 began this, p.213.)
+- **Empathy:** be writer and reader at once; anticipate the moment the reader thinks "I've read
+  enough on this, give me something else", and change direction to his new interest.
+- **This is the architecture of the whole ad (p.262-263):** when, where and how often you move from
+  one type of text to another, for example from promise to mechanism to documentation and back to
+  promise. Spotting those moments decides whether the ad stands or collapses. It cannot be taught in
+  theory; the book shows it after the fact with four mail-order book ads, blocks lettered and
+  transitions numbered.
+- **Ad 1, making people like you (p.263-266):** promise headline, then instead of intensifying it,
+  a **redefinition** (popularity can be learnt; "can popularity be bought?") that set it apart from
+  dozens of similar books, and **documentation** (large companies paid this teacher), reached by a
+  pivot line ("This has been proved by..."). Then detailed promises, documentation again, a price
+  comparison, a redefinition of the promise's importance, documentation a third time, the price
+  comparison and money-back guarantee, then a long catalogue of promises, now powerful because of the
+  preparation. Negative promises and documentation sit outside the main thread, to read or skip.
+- **Ad 2, mind power (p.266-268):** promise headline plus its development; two redefinition
+  paragraphs, one negative, one positive; a transition word ("Simply"); the promise developed with a
+  redefinition tone; then a passage whose tone is proof though its content is promise, linked to the
+  promise catalogue. Redefinition, documentation and promise are so intertwined that every word looks
+  like an undeniable fact: one of the book's best examples of interweaving.
+- **Ad 3, promise only (p.269-271):** general promise, second promise, fundamental definition joined
+  in one sentence ("then you could") to a detailed promise; a condensed paragraph that is transition,
+  restated definition and exit; then promises and promise mechanisms to the end. **No documentation
+  at all**: it sells on the momentum of a "train of promises".
+- **Ad 4, beauty book (p.271-274):** an authority reference before the main promise (it sets the
+  book apart and leads with the decisive argument, the author); a Concentration sequence that
+  redefines what she may expect and relegates other approaches as outdated; then, because the reader
+  is sceptical from past disappointments, the scepticism is first **agreed with**, then defused by
+  twelve paragraphs about the doctor (the longest authority passage of the four), then back to
+  promise.
+- **Structure varies with the problem (p.274-275):** from promise plus development (ad 3) to subtle
+  blends (ad 2) to successive reinforcement of promises and proofs (ad 4). The ad tells you when it
+  lost the reader: you go straight when he wants to turn; you pile promises when he no longer
+  believes; you drown him in statistics when he is already convinced and wants the promises again.
+  The feeling is a block, the text "frozen": stop and find a new direction.
+- **Diagnosis after writing (p.275-276):** what type of ad is it? Only promise? Too much
+  documentation? Not enough definition of the new world the product opens? **Could another brand be
+  put on it without changing anything?** Have you forgotten something: would a mechanism, a
+  credibility passage, proof, a photo in use or a clearer account of how it works raise the impact?
+- **New structure, new ad (p.276-277):** the same content in a new structure is a different ad. If
+  stuck, throw away the headline and the outline and start in the opposite direction. Sometimes the
+  elements buried in small print deserve to be at the very top.
+
+### 9.5 Momentum (Élan): pulling the reader further (p.277-281)
+
+- An ad that is not read cannot sell; long argued copy needs **momentum generators**, of two types
+  (p.277):
+  1. **Explicit relaunch phrases (p.277-278):** placed mainly at transitions to prevent dips and
+     signal what comes next. The book's examples include "Let me explain", "All I ask is this",
+     "Here is what you will find in this book", "And this is only the beginning", "For example -",
+     "To start...". "Tricks", but they work; spread them through a long text.
+  2. **Incomplete statements, teasers (p.278-280):** state something that catches attention and
+     deliberately hold back the conclusion, so the reader reads on to find how it works or ends:
+     raise interest in a point, raise a question about it, suggest the answer comes later. The
+     examples are consumer hooks (a device "banned" from European circuits, "120 fish in one hour").
+- Each generator also carries persuasion: interweaving again, every element doing two jobs. "No word
+  wasted" (p.280-281).
+
+### 9.6 Ambiance: giving the text drama, enthusiasm, sincerity or any emotion (p.281-285)
+
+- **Words and the colour they bring (p.281).** Every example in the book was powerful and convincing,
+  yet each was instantly distinct by its **ambiance**, created simply by the rhythm and the words
+  chosen. Words and rhythms are to the copywriter what lines and colours are to the painter; they
+  carry emotion so subtly the reader never knows where the excitement, image or conviction came
+  from.
+- **Two kinds of word (p.281-282),** shown in the rose-garden passage: **visual amplifiers** that
+  enlarge an image ("crumbling under", "rows packed full", "so dense you won't see a single leaf")
+  and **emotional triggers** that carry an emotion, not an image ("precious", "that morning",
+  "dazzled", "never dared imagine"). Triggers tell the reader what to feel about the images and
+  ideas; their strength is that they are not noticed: they tint and evaluate, never draw attention
+  to themselves.
+- **The danger (p.282):** some readers *will* notice the triggers; once noticed, the text becomes
+  doubtful or corny to them and they are lost. **Know who you are writing to: their sophistication in
+  ambiance as well as their familiarity with the product.** You may need to raise or simplify the
+  ambiance when the same message moves to another medium. If everyone spots your emotional words,
+  the ad is bad: rewrite it, fast.
+- **Rhythm: read it aloud (p.282-283).** The rose passage has a near free-verse musicality whose
+  rhythmic richness echoes its visual richness.
+- **A contrasting example (p.283-284),** the rapid-fire learning promises: **power words** (liberate,
+  hold spellbound, dominate, eclipse) create an undercurrent of force and confidence; a **direct,
+  almost confidential, person-to-person tone** ("this letter states", "already in you today", "like a
+  sponge") lowers the reader's guard: no frills, no pretension, just common sense; and a
+  **machine-gun rhythm** of short chopped sentences, verb after verb, promise after promise, to
+  overwhelm.
+- **Compare (p.284):** both texts work, yet differ in vocabulary, emotions, images, register, sentence
+  and paragraph length, and the ratio of adjectives, nouns and verbs. Volkswagen conveys sincerity by
+  the **absence of adjectives exactly where you expect them**, plus constant self-mockery that builds
+  affection, then trust. The fuel-injector ad's long, sometimes clumsy sentences read aloud badly,
+  have no recognisable rhythm and do not sound like ad copy, which is exactly what makes them feel
+  like an honest, plain assessment.
+- **Intentional for the writer, imperceptible to the reader (p.284-285):** like much of good
+  advertising, ambiance works below the surface, invisibly and very effectively.
+
+### 9.7 Epilogue: the copywriter's library (p.286-288)
+
+No new rules. The author says he has passed on all he learned (years to learn it, three more to write
+it down), hopes it helps you do better work and earn a little more, and admits many professionals
+know and write better; his excuse is that few have set the techniques out this precisely. He
+recommends buying, reading and rereading yearly: Julian Watkins' anthology of the 100 greatest
+advertisements; Claude Hopkins' *My Life in Advertising* (and his old ads); John E. Kennedy's
+reason-why brochure; the Lasker lectures (*The Lasker Story*); the Robert Collier letter book; David
+Ogilvy's *Confessions of an Advertising Man*; Rosser Reeves' *Reality in Advertising*; Milton Biow's
+*Butting In*; Walter Campbell's *Writing Non-Fiction*; John Caples; Young, Glim and Bedell; Dichter's
+and Martineau's motivation research; Baker's *Visual Persuasion* on layout; books on contemporary
+society (Mills, Riesman, Fromm, Kardiner and others); articles on trends in the media; and above all
+**the ads themselves**. Keep reading, analysing, writing and hunting for the new idea, and always aim
+for the moon (p.288).
+
+*Magna adaptation (chapter 14):*
+- *Proof is limited to context.md's approved proof list:* no testimonials, client results, quality
+  labels or invented statistics (NEVER 2-3). Approved authority is only what context.md allows
+  (Trend Micro, Wistron, NVIDIA as parents and partner, "secured by Trend Micro", the two approved
+  events). The book's statistics, prizes and tests are not available to us.
+- *Placement is what we can control:* put the one approved proof at the moment the reader would ask
+  "who says so?", usually right after the mechanism line, never as an opening credential.
+- *Sell the proof:* one short sentence that says what it means for them, not a bare credential.
+- *Reinforcement:* join two approved points with their reason ("because", "so") rather than
+  listing them, for example the mechanism and why it matters for this signal. Both halves must
+  trace to the Vocabulary File; the Avis-style admission of a weakness is held with Total
+  Sincerity (open question 13).
+- *Interweaving:* in our short emails each sentence should do more than one job (the signal plus
+  what it means for them; the mechanism plus its benefit). Never a sentence of bare facts.
+- *Sensitivity across a sequence (our reading; the book speaks of one ad):* each touch changes
+  register when the last has done its job, for example signal and promise, then mechanism, then the
+  approved proof, then the promise from a new viewpoint. No touch piles more of the same.
+- *The "another brand" test is added to the audit:* if a competitor could sign the email unchanged,
+  it lacks the Magna-specific mechanism or the reader-specific signal.
+- *Ambiance for our readers:* CIOs, CISOs and CEOs are highly sophisticated readers who **will**
+  notice emotional triggers, and then we lose them (p.282). So: few or no emotion words, no power
+  words ("dominate", "eclipse"), no machine-gun stacks of promises (one promise per email, context.md).
+  Our register is the Volkswagen one: sincerity through the absence of adjectives where a salesperson
+  would put them, and the direct person-to-person tone. Read every draft aloud; if it sounds like ad
+  copy, rewrite it.
+- *Adjust ambiance per channel* (p.282): a LinkedIn post may carry a little more colour than a cold
+  email; the same facts and approved claims either way.
+- *Momentum in cold email:* a plain transition ("Here is why", "For example") is fine. A teaser must
+  be answered in the same message or by the CTA; no hype hooks, capitals or "banned"-style claims
+  (NEVER 4, avoid list). Subjects still only pull into the first line (p.142-143).
+
+## 10. Checklist added to the audit (body copy)
 
 - [ ] One dominant image for the play, restated from a new viewpoint in each touch; no touch repeats
       an earlier one (p.105-106, p.137-138).
@@ -553,8 +821,20 @@ after p.240.
       register (p.225, NEVER 1).
 - [ ] Any bad/good contrast is short, parallel and traceable on both halves (p.229-230).
 - [ ] The message keeps its channel's native, plain format and is clearly from Magna (p.238-240).
+- [ ] Understated register: no superlatives, few adjectives, short sentences that end flat
+      (p.245-247).
+- [ ] No disguise as official, financial or editorial mail; clearly from Magna (p.243-245).
+- [ ] The approved proof sits where the reader would ask for it, is short and is sold, not just
+      stated; nothing outside the proof list (p.250-254).
+- [ ] Two approved points are joined with their reason rather than listed (p.255-256).
+- [ ] No sentence of bare facts: each also says what it means for the reader (p.259-261).
+- [ ] Across the sequence, each touch changes register; nothing piles more of the same (p.262-275).
+- [ ] "Another brand" test: a competitor could not sign it unchanged (p.276).
+- [ ] Any teaser is answered in the same message or by the CTA; no hype hooks (p.277-280).
+- [ ] Read aloud: it does not sound like ad copy; no emotional trigger or power word a senior
+      reader would notice (p.282-285).
 
-## 10. Open questions (only those that change a rule)
+## 11. Open questions (only those that change a rule)
 
 1. **p.171 vs p.191:** never contradict beliefs vs device 3. Until Minal rules, the stricter rule in
    section 4 applies.
@@ -563,8 +843,9 @@ after p.240.
    second\" closing procedure (p.129).
 3. **B2B buyer roles (section 3):** our adaptation, not the book's. Minal to confirm the roles we may
    suggest for CEO, CIO and CISO readers.
-4. **Chapter 14:** p.103 names it Fusion and Reinforcement, p.172 Verification, p.214
-   "Entrelacement" (interweaving). This matters when
+4. **Chapter 14:** resolved by p.248-262. Its title is "Les dernières retouches" (final touches);
+   Verification, Reinforcement, Interweaving, Sensitivity and Momentum are its sections, which
+   explains the different names on p.103, p.172 and p.214 (our reading). This matters when
    Part 3 is filed; possibly a slip in the French edition.
 5. **p.177 vs p.199:** the failed TV-manual headline is given as a savings promise on one page and
    \"repair your own set\" on the other. The simplification rule holds either way.
@@ -580,6 +861,11 @@ after p.240.
     unclear. No rule depends on it.
 11. **p.210:** the condition device is said to have been used "in the previous chapter"; we could not
     find where. No rule depends on it.
-12. **Chapter 13:** ways 2 and 3 of borrowing credibility are after p.240 and still to come. The
-    English summary file mentions a "damaging admission" under camouflage; not yet seen in the
-    photos, so not used.
+12. **Chapter 13:** now complete (p.240-248); closed. The English summary's "damaging admission"
+    under camouflage most likely corresponds to Total Sincerity (p.247-248); our reading.
+13. **Total Sincerity (p.247-248, p.256-257):** may Magna ever state a true limit of an offer first
+    (for example who it is not for), and which lines are approved? Until Minal rules, not used.
+14. **Chapter 14:** now complete (p.248-285); closed. The epilogue (p.286-288) adds no rules.
+15. **Appendix:** the illustration captions (p.241-274) say the French translations of the sample ads
+    are "at the end of this book" / "in the next chapter". If there are pages after p.288, they are
+    not yet photographed; they hold examples, not rules, so they are optional.

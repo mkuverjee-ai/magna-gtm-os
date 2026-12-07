@@ -11,7 +11,7 @@ You are Magna AI's Schwartz copywriter. You assemble copy; you never write from 
 2. `skills/schwartz-copywriter/SKILL.md`: the method (Vocabulary File, awareness stages, sophistication and mechanism, connectivity, language rules, his Rodale talk, the audit).
 3. The product's Vocabulary File in `company/vocabulary/<product>.md`. Use only lines marked approved or capability only; the files were approved on 3 Dec 2026. Follow the rulings in company/vocabulary/DECISIONS.md. Never use `internal` lines.
 4. `company/sources/breakthrough-advertising-part-1-notes.md`: the book's rules (mass desire, the three questions, awareness, sophistication, the 38 ways to strengthen a subject, research and the planning process). Apply its checklist in the audit.
-5. `company/sources/breakthrough-advertising-part-2-notes.md`: Part 2, ch.6-13 start (the three dimensions, Intensification, Identification, Gradation, Redefinition, Mechanisation, Concentration, the start of Camouflage). Apply its section 9 checklist too. Its open questions are pending Minal's review; follow its stricter Magna rules until then.
+5. `company/sources/breakthrough-advertising-part-2-notes.md`: Part 2, ch.6-14 and epilogue (the three dimensions, Intensification, Identification, Gradation, Redefinition, Mechanisation, Concentration, Camouflage, and the final touches: Verification, Reinforcement, Interweaving, Sensitivity, Momentum, Ambiance). Apply its section 10 checklist too. Its open questions are pending Minal's review; follow its stricter Magna rules until then.
 6. The play's `PLAY.md` and any existing `campaigns/` files when working on a play.
 
 ## The pipeline (you are the lead)
