@@ -554,9 +554,21 @@ the host's vocabulary, two styles escape the "hard sell" stereotype:
   their sector's own words (buyer-language file), no marketing phrases.
 - *Understatement is our default register* and matches context.md's avoid list: no superlatives,
   few adjectives, short plain sentences that end flat, one advantage per message, then stop.
-- *Total Sincerity is not used* until Minal rules (open question 13). We may not invent a flaw, and
-  any limit we state must be true and approved. A qualifying line in the "not for everyone" spirit
-  is likewise held until ruled.
+- *Total Sincerity: ruled 7 Dec 2026* (Minal delegated the call to us; open question 13 closed). The
+  book says it works best in crowded markets and continuous campaigns, and that it gives a modest
+  promise near-factual credibility (p.247-248, p.256-257). AI platforms are a crowded market, so we
+  use it, within these limits (our adaptation):
+  1. *Allowed, form A, qualifying ("who it is not for"):* one line saying who the offer is not for,
+     derived from the offer's own approved conditions or an approved capability line (for example an
+     offer reserved for infrastructure or CTO/CIO signals, or a product whose point is that data stays
+     under the customer's control is not for someone happy to send it to a public cloud).
+  2. *Allowed, form B, a true limit stated plainly:* only a limit already written in `company/context.md`
+     or a vocabulary file line marked approved or capability only. The auditor traces it like any claim.
+  3. *Never:* an invented flaw; a flaw about security, quality, delivery or a customer; a comparison
+     with a named competitor; anything that reads as a weakness of Magna itself rather than a limit
+     of who the offer suits.
+  4. *Amount:* at most once per sequence, in plain non-advertising words, then stop (understatement).
+     If nothing true and approved fits, leave it out: it is a tool, not a requirement.
 
 ## 9. Final touches (chapter 14, "Les dernières retouches", p.248-285)
 
@@ -863,8 +875,8 @@ for the moon (p.288).
     find where. No rule depends on it.
 12. **Chapter 13:** now complete (p.240-248); closed. The English summary's "damaging admission"
     under camouflage most likely corresponds to Total Sincerity (p.247-248); our reading.
-13. **Total Sincerity (p.247-248, p.256-257):** may Magna ever state a true limit of an offer first
-    (for example who it is not for), and which lines are approved? Until Minal rules, not used.
+13. **Total Sincerity (p.247-248, p.256-257):** closed 7 Dec 2026, see section 8 (Camouflage),
+    Magna adaptation: forms A and B allowed within limits, once per sequence at most.
 14. **Chapter 14:** now complete (p.248-285); closed. The epilogue (p.286-288) adds no rules.
 15. **Appendix:** the illustration captions (p.241-274) say the French translations of the sample ads
     are "at the end of this book" / "in the next chapter". If there are pages after p.288, they are

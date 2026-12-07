@@ -106,7 +106,7 @@ Creativity is connecting two things that did not belong together. The agent work
 | "Can't be done" teasers | Allowed only if the email proves it at once and it is true; never clickbait |
 | Risk-free trial, money-back, free premiums | The free first step (assessment, pilot, sizing, review) and approved assets |
 | Camouflage: imitating the medium's format and phrasing, official or financial mail | The channel's native plain form only (a note between professionals, a native LinkedIn post); never disguised as editorial, official or financial mail; always clearly from Magna |
-| Total Sincerity: stating the offer's flaws first | Held until Minal rules (Part 2 notes, open question 13) |
+| Total Sincerity: stating the offer's flaws first | Allowed since 7 Dec 2026 within limits: "who it is not for" from approved offer conditions, or a true limit already in context.md or an approved/capability vocabulary line; never invented, never about security, quality, delivery or a customer; once per sequence at most (Part 2 notes, section 8) |
 | Power words, machine-gun promise stacks | Understatement; our senior readers notice emotional triggers (Part 2 notes 9.6) |
 | 33-minute timed sessions and breaks | Not needed by an agent; kept as the two-pass method in section 5 |
 
