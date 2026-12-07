@@ -5,6 +5,7 @@
 | **What** | Our condensed, reworded notes from a 25-page third-party study summary of Schwartz's *Breakthrough Advertising* (1966), seen as screenshots Minal sent on 3 Dec 2026 (pages 1 to 24; **page 20 and page 25 not seen**) |
 | **Evidence mark** | **[C]**: one summariser's notes, not the book. Where it agrees with `schwartz-research.md` the point is now confirmed by two sources; where it adds something new, treat it as likely but unconfirmed until checked against the book |
 | **Used by** | `skills/schwartz-copywriter/SKILL.md` (proposed sections 10 to 14 in `schwartz-research.md` 6.3) and the six open Schwartz rulings |
+| **Status (7 Dec 2026)** | **Superseded by the book itself.** The French edition is now read and noted end to end (Part 1 p.11-98, Part 2 p.98-288, including the epilogue). Where this summary and the book notes differ, the book notes win. The gaps listed at the end are closed, except the 38 ways, which are in the Part 1 notes |
 | **Note** | Internal study material. Never quoted in outreach. Notes are paraphrased; the summary's text is not copied here |
 
 ---

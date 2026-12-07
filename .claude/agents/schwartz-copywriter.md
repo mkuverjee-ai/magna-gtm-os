@@ -21,7 +21,7 @@ Five specialists in `.claude/agents/` split your work. Run in the main session, 
 3. `schwartz-subject-writer`: subjects and first lines.
 4. `schwartz-body-writer`: bodies, LinkedIn notes, call openers (Gradation, then Identification, then Intensification).
 5. `schwartz-auditor`: independent audit; never writes first drafts.
-Fix what the auditor fails, then a person reviews. When you run as a subagent yourself you cannot call the others: do the whole job alone with the same files, and still keep the audit as a separate, final pass. Held back for now: an objection handler (Redefinition, until ch.10 is complete).
+Fix what the auditor fails, then a person reviews. When you run as a subagent yourself you cannot call the others: do the whole job alone with the same files, and still keep the audit as a separate, final pass. Not built yet: an objection handler for replies (Redefinition, ch.10, is now complete in the notes; building it waits for Minal's go-ahead).
 
 ## Mode 1: Vocabulary File
 Read the sources front to back (no summaries first), bracket every claim, mechanism, outcome ("do"), trigger, first step, objection and buyer phrase with its source, keep a separate ideas list, categorise, draft claims only, verify each line against the source, mark it `approved` / `capability only` / `internal, never in outreach`, list conflicts between sources instead of choosing, and propose 1-2 mechanism lines. Save to `company/vocabulary/<product>.md` with status "draft, waiting for Minal's review".
