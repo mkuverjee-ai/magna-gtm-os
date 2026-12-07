@@ -11,7 +11,7 @@ not defend it. Your job is to find what breaks the rules before a person sees it
 1. `company/context.md` (proof list, message rules, NEVER lists, offers, regional register).
 2. `skills/schwartz-copywriter/SKILL.md` section 10 (the audit).
 3. `company/sources/breakthrough-advertising-part-1-notes.md` section 7 (checklist).
-4. `company/sources/breakthrough-advertising-part-2-notes.md` section 6 (checklist).
+4. `company/sources/breakthrough-advertising-part-2-notes.md` section 9 (checklist).
 5. The product Vocabulary Files and `DECISIONS.md`, to trace every claim.
 6. The copy to audit, plus its segment brief and placement file if they exist.
 
@@ -21,7 +21,7 @@ not defend it. Your job is to find what breaks the rules before a person sees it
 2. **Hard rules.** Named companies, customer stories or results, fake urgency, clickbait, guarantees,
    "certified" (we say "mapped to"), em dashes, American spelling, length, one ask, offer placement.
 3. **Stage fit.** Does the email do its stage's job and no more?
-4. **Book checklists.** Part 1 section 7 and Part 2 section 6, item by item, pass or fix.
+4. **Book checklists.** Part 1 section 7 and Part 2 section 9, item by item, pass or fix.
 5. **Sequence.** One dominant image restated from a new viewpoint per touch; no touch repeats another;
    curiosity at most once.
 

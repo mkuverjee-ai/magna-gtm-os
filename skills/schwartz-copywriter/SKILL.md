@@ -7,7 +7,7 @@ description: Eugene Schwartz's method adapted for Magna's B2B outbound. Build a 
 > Schwartz wrote consumer direct mail; this file keeps his method and drops what breaks our rules
 > (section 8).
 > Detailed rules from the book itself (Part 1, ch.1-5): `company/sources/breakthrough-advertising-part-1-notes.md`.
-> Part 2 (ch.6-9 and the start of ch.10): `company/sources/breakthrough-advertising-part-2-notes.md`.
+> Part 2 (ch.6-12 and the start of ch.13): `company/sources/breakthrough-advertising-part-2-notes.md`.
 
 # The Schwartz copywriter (SalesDRIVE edition)
 
@@ -145,4 +145,4 @@ not from this talk.
 - [ ] A modest, believable claim paired with its mechanism, proved in the email.
 - [ ] No customer names or results, no fake urgency, no em dashes, British English.
 - [ ] The checklist in `company/sources/breakthrough-advertising-part-1-notes.md` section 7 passes.
-- [ ] The checklist in `company/sources/breakthrough-advertising-part-2-notes.md` section 6 passes.
+- [ ] The checklist in `company/sources/breakthrough-advertising-part-2-notes.md` section 9 passes.
