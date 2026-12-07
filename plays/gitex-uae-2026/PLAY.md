@@ -85,3 +85,5 @@ has worked Monday to Friday since 2022. This play uses UAE days; confirm.
   Schedules set: Gulf 14:00-15:30 Dubai Mon 7 / Wed 9 / Thu 10 / Mon 14; Africa 16:00-17:30 Dubai
   Mon 7 / Wed 9 / Thu 10 / Tue 15. Both still drafts: going live waits for Minal's "launch it".
   Not loaded: 6 approved + 8 pending_review rows (not in Instantly).
+- 2026-12-07: Minal: "launch GITEX messages only no content". Both Instantly campaigns activated
+  (Gulf, Africa: status active). Email only; no LinkedIn posts or images published.
